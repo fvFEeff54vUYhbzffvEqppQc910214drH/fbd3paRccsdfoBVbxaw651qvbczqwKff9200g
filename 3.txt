@@ -4562,3 +4562,9 @@ vmess://eyJ2IjpudWxsLCJwcyI6Ilx1ZDgzY1x1ZGYxMCBUQ1AtTm9uZSB8IEBvcmFuZ2VfdnBucyIs
 
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.74:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=yahoo.com&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40orange_vpns
 
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?security=tls&encryption=none&headerType=none&type=tcp&allowInsecure=0&sni=edge-test-01.arrowinout.com#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40v2rayngvpn
+
+vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=hw8.iranichergh.com.#%F0%9F%8C%90%20WS-TLS%20%7C%20%40v2rayngvpn
+
+vless://3a8739a5-468b-4980-ae9f-1d2407f80a59@104.18.41.183:8443?mode=gun&security=tls&encryption=none&fp=chrome&type=grpc&serviceName=76b4f807ac647f03846294e62beb5c98&allowInsecure=0&sni=a1076.yanbckh.biz#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40v2rayngvpn
+
