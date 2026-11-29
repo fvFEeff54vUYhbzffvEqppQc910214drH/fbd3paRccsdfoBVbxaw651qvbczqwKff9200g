@@ -6,3 +6,7 @@ vless://a8d9c86f-cddb-4fa5-96f7-f68eb48b3cb3@sg01.cf.sh-cloudflare.sbs:8443?path
 
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.52.216:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20TCP-None%20%7C%20%40LonUp_M
 
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.52.216:22222?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40PrivateVPNs
+
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?mode=gun&pcs=2A%3AA2%3AF2%3A3A%3A5D%3A24%3A98%3A6B%3AF2%3AB5%3A9C%3A70%3A83%3AA2%3ADD%3A68%3A06%3A76%3AEA%3A58%3A4D%3AB0%3A10%3A91%3A19%3A76%3A6D%3A7E%3A4E%3AB7%3AC3%3A50&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=api.v1.StreamService&allowInsecure=0&sni=river-3-364.rtbcdn.ru#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40Tunder_vpn
+
