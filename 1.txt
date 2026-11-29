@@ -1,5 +1,7 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?sni=river-3-317.rtbcdn.ru&alpn=h2&type=grpc&serviceName=api.v1.StreamService&fp=edge&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20GRPC-TLS%20%7C%20%40v2nodes
+
 vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws&path=/#%F0%9F%87%B3%F0%9F%87%B1%20WS-None%20%7C%20%40v2nodes
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEdkZNQUFWSk1zOTNRbmw0VzRyeGU1ZTl4eEM2NVlGZQ@82.152.132.211:8044#%F0%9F%87%B7%F0%9F%87%B4%20TCP-None%20%7C%20%40LonUp_M
@@ -97,6 +99,4 @@ vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?path=%2F&security
 vmess://eyJhZGQiOiI0Ny4yNDQuMTIwLjE5NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI0NWI4MzUxOS05YzRmLTQwNTItYTExYi0wMmUwMTdiNjM2ZDQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwicGNzIjoiIiwicG9ydCI6IjM2NzAzIiwicHMiOiJcdWQ4M2NcdWRkZWRcdWQ4M2NcdWRkZjAgV1MtTm9uZSB8IEBDb25maWdWMnJheU5HIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoiYXV0byIsInYiOiIyIiwidmNuIjoiIn0=
 
 vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?security=tls&encryption=none&insecure=0&host=matrix.learnpodedu.com&fp=edge&type=ws&allowInsecure=0&sni=matrix.learnpodedu.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40ConfigV2rayNG
-
-vless://8cef7621-c6f0-486e-b51d-59c30c5b0b25@95.128.71.79:10444?security=reality&encryption=none&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=8debcf36f1cc69ff#%F0%9F%87%A7%F0%9F%87%BE%20TCP-Reality%20%7C%20%40ConfigV2rayNG
 

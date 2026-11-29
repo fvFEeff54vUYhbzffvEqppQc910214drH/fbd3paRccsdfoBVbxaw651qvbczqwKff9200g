@@ -4512,3 +4512,5 @@ vless://7b5f8130-bccd-4215-861e-ca70988bee4d@82.152.132.211:8020?security=&encry
 
 trojan://174rUJ1RGKdZ4ETwzu9uhT2GEeof2zrp@78.159.250.189:443/?type=tcp&security=tls&sni=node228.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20TCP-TLS%20%7C%20%40LonUp_M
 
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?sni=river-3-317.rtbcdn.ru&alpn=h2&type=grpc&serviceName=api.v1.StreamService&fp=edge&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20GRPC-TLS%20%7C%20%40v2nodes
+
