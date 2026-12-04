@@ -1,5 +1,25 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+trojan://vi89n1g9-bdza-roko-g6z2-1qkxc18coxpy@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://qvt81m1r-fx6y-ygyq-ovla-9hsaf2cc0zgf@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://ltgl07bf-bd64-gmtp-isqp-af6fwdbd90qz@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://3c4e10af98c30972@23.247.137.64:443?sni=n2.gladns.com&peer=n2.gladns.com&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org&peer=ftp.debian.org&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://mitivpn@199.232.78.158:443?sni=global.fastly.com&peer=global.fastly.com&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://bk97zeps-ypn2-qm58-7ayv-1rxtbfy4lmz7@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://s4w4f90p-x37y-wb4b-fqtn-l4bs9i1i5sbl@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://p7i3wgxr-i4rh-y338-dxgf-o0ptdjprcgxo@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://xrrlast2-x74c-snor-gkyf-tp4bo9liv7rp@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
 trojan://omtmzkz9-q0g0-qfou-sbrb-r7332753gtyy@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
 trojan://n3lumrez-spbs-31iv-hq6j-a3qe9z4sem7y@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
@@ -24,11 +44,15 @@ vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=
 
 vless://0e9f8f09-0750-4d49-ad76-715d8efc6682@94.228.169.99:443?security=reality&encryption=none&pbk=8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.google.com&sid=70e62276c8cbe1e4#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40FreakConfig
 
-vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@194.15.36.61:443?security=reality&encryption=none&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=playza-app.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40planB_net
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.93.100:22223?encryption=none&security=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40DirectVPN
 
-vless://a6c4de33-b99f-4ea0-8762-67eedd3917cc@bropas.netbazshop.ir:8080?security=reality&encryption=none&pbk=n6X7NsIIyoJD95edXX99lNR4Rm26bTl_2nVo3sml4jI&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=488942#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40planB_net
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.93.100:22224?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40VlessConfig
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@13.40.153.225:443?type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.93.100:22222?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40PrivateVPNs
+
+vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&encryption=none&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&headerType=none&fp=chrome&spx=%2Fb3f2fa7448676a1&type=tcp&sni=nvplm.stg.nvidia.com&sid=3b#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFRDUC1Ob25lIHwgQGZpbGVtYmFkIiwiYWRkIjoicGlzaGFtYmFrdS5ob3Jtb3ptb2JpbGUxMC5pciIsInBvcnQiOiI0MjgzMCIsImlkIjoiMzIzNGU3OTktN2E5Mi00YTU5LWFjZTktZTI4ZDRlMDJiNTJmIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIiLCJwY3MiOiIiLCJ2Y24iOiIiLCJlY2giOiIiLCJwcXYiOiIifQ==
 
 vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@vpn-770e.ch1.wcloud.pw:443?encryption=none&security=reality&sni=vpn-770e.ch1.wcloud.pw&fp=chrome&pbk=EfgXW2AT1bf72cEjUQKSsmozLernywJjNf0V22ywJ00&sid=c7ea1fdea549eb75&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
@@ -75,28 +99,4 @@ vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?type=tcp&security
 vless://fb721937-6284-00ca-9cbd-c3ba2cb66b4a@171.22.138.6:8437?type=xhttp&security=tls&path=/dn/xh&sni=171-22-138-6.sslip.io&fp=firefox#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40RONINVPN1
 
 trojan://v9o4t2pi-3cie-wv1r-pbld-6lsclmf6yq9h@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://n67sijew-q70c-cvzq-u0vc-88njurzmtjab@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://uco3hy0v-v8gq-mhwf-tb3v-yv62ph9o71v9@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIFdTLVRMUyB8IEBST05JTlZQTjEiLCJhZGQiOiIxODUuMjQ0LjIwOC4xOTYiLCJwb3J0Ijo4MDgwLCJpZCI6ImJkZDIyODQxLWM0ZDItNGFhOC1hY2YyLTk1YWE5MTI1ZjE1OSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMifQ==
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLU5vbmUgfCBAUk9OSU5WUE4xIiwiYWRkIjoiMTA0LjMxLjE2LjEwNCIsInBvcnQiOjgwLCJpZCI6IjEyYzI1YjUwLWY2YzctMTFlZC1iMjMwLTIwNWM2ZDVmNWQ3OCIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJwYXRoIjoiL3FtYmRreXpuIn0=
-
-trojan://vi89n1g9-bdza-roko-g6z2-1qkxc18coxpy@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://qvt81m1r-fx6y-ygyq-ovla-9hsaf2cc0zgf@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://ltgl07bf-bd64-gmtp-isqp-af6fwdbd90qz@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://3c4e10af98c30972@23.247.137.64:443?sni=n2.gladns.com&peer=n2.gladns.com&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org&peer=ftp.debian.org&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://mitivpn@199.232.78.158:443?sni=global.fastly.com&peer=global.fastly.com&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://bk97zeps-ypn2-qm58-7ayv-1rxtbfy4lmz7@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://s4w4f90p-x37y-wb4b-fqtn-l4bs9i1i5sbl@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
