@@ -16,34 +16,6 @@ vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwi
 
 vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=fa3ea655619a3e78&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&encryption=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40orange_vpns
 
-vless://d715256a-732e-4a96-bbcc-cf808040a11e@202.181.148.76:443?security=reality&encryption=none&pbk=JGKUjcu8BHj4ciJsms_Lro3ZZTAM4gUfq7YreLdPNSU&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&sid=344dfc08248a9815#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40prrofile_purple
-
-vless://TELEGRAM-ID-conf0088@img.tworiverssoftware.com:8443?security=reality&encryption=none&pbk=oUJl9fhLvCqVeu7gZ1nGCIttWzrhddMpyVgo02do8lo&headerType=none&fp=chrome&spx=%2Fa4e4ff8f8ffe163&type=tcp&flow=xtls-rprx-vision&sni=dubbelh.nl&sid=f502642a#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40prrofile_purple
-
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#%F0%9F%87%B2%F0%9F%87%BE%20WS-TLS%20%7C%20%40v2nodes
-
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@t2w2t2w2.bpca2026.top:443?allowInsecure=1&sni=t2w2t2w2.bpca2026.top&type=ws&host=t2w2t2w2.bpca2026.top&path=/images#%F0%9F%87%B9%F0%9F%87%BC%20WS-TLS%20%7C%20%40v2nodes
-
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top&type=ws&host=zhilegelian444.bpca2026.top&path=/images#%F0%9F%87%B9%F0%9F%87%BC%20WS-TLS%20%7C%20%40v2nodes
-
-vless://6fcb287e-1b92-4c03-b5ca-aa668dad2f51@S1.LoadBalance.LAT:9090?mode=gun&security=reality&encryption=none&authority=&pbk=OTv4I7eaaqHgYAlL5EIrDlotApPujvk9OoJU58FRGz4&fp=firefox&type=grpc&serviceName=mgrpcm&sni=refersion.com&sid=e17185329455b179#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40manVPN
-
-vless://05519058-d2ac-4f28-9e4a-2b2a1386749e@3.65.5.221:22224?type=ws&security=tls&path=%2Ftelegram-channel-vlessconfig&sni=trojan.burgerip.co.uk#%F0%9F%87%A9%F0%9F%87%AA%20WS-TLS%20%7C%20%40manVPN
-
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&sni=fuck.rkn&sid=01&insecure=0&flow=xtls-rprx-vision#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWZDBFQ1VsN1BZQkVrYXNKdnNlaDZ5cmNtMG5WeG5GVA==@shadow2.ultimatemann.ir:9595#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-vless://b548f8b8-3341-47fd-9031-249ab79806b2@arzoonitunel10.ultimatemann.ir:8888?encryption=mlkem768x25519plus.native.0rtt.XOuRJ8EyYpo1apVrxrH49OQ1rHZZGd8NFJq1JYfnRgE&security=reality&type=tcp&headerType=none&sni=telewebion.ir%3A443&fp=chrome&pbk=Aumfll3sv2CKBsLtj2Jo9T76gi-hJSjE6KlAdm3gYU4&sid=005e564e5fb40937#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@172.96.164.66:443?security=reality&encryption=none&pbk=3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usanode.velox-network.org&sid=a1ab5a56bcca12#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://07cd28ac-8940-27be-a2a5-1698eb72647a@87.107.194.110:1631?path=%2F&security=&encryption=none&type=httpupgrade#%F0%9F%8C%90%20HTTPUpgrade-None%20%7C%20%40filembad
-
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=qq&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b09ce88.vmagnum.win#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40chillguy_vpn
-
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.245:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b09ce88.vmagnum.win#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40chillguy_vpn
-
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjM4LjExMC4xLjI0NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOjE4MDAwLCJwcyI6Ilx1ZDgzY1x1ZGYxMCBUQ1AtTm9uZSB8IEBvcmFuZ2VfdnBucyIsInNjeSI6ImF1dG8iLCJzbmkiOiIzOC4xMTAuMS4yNDYiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiIsIm5hbWUiOiJARmFyYXpWMnJheSAifQ==
 
 vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjY3LjIyMC44NS40NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmFtZSI6IlVTIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCB8IEBSYXlkaWthbHggfCA0Njc0MUMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6MTgwMDAsInBzIjoiXHVkODNjXHVkZjEwIFRDUC1Ob25lIHwgQG9yYW5nZV92cG5zIiwic2N5IjoiYXV0byIsInNuaSI6IjY3LjIyMC44NS40NiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
