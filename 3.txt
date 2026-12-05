@@ -1,21 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.214.92:22223?encryption=none&security=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40DirectVPN
-
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.214.92:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20TCP-None%20%7C%20%40VlessConfig
-
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.214.92:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20TCP-None%20%7C%20%40PrivateVPNs
-
-vless://aeb99171-1ff2-4821-b59b-66c8b6c8f452@31.76.27.171:443?flow=xtls-rprx-vision&fp=chrome&pbk=Hjul1cfYyPRLtzqqflYgIkP646ddE6a5pn9GbEoIGGs&security=reality&sid=30d826328b00a3&sni=adantika.ru&spx=%2Fbb6ae7a7c752835&support-x25519mlkem768=true#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://18742d10-5f71-4fd2-92b8-e51a5730a4ea@panel.jorvexo.ir:1152?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&spx=%2F&type=xhttp&sni=in.tradingview.com&sid=ead6bdba606219a2#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40filembad
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozQ2wvZjF3aGEyQ08wQ2hYTTJVVW1uM1Nreld4VUZTdGNXN2ZuTjg0V25ZPQ@e5.cover20.ir:31973?type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:20302?security=&encryption=none&headerType=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.50.195:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.202.177:443?security=reality&encryption=none&pbk=4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8&headerType=none&fp=chrome&type=tcp&sni=delivery.mp.microsoft.com&sid=ec77cd113fc57140#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
@@ -827,6 +811,8 @@ vless://7812d068-e962-49a8-8159-6cf0c3230c2e@login.arakphone.ir:5856?security=re
 vless://7812d068-e962-49a8-8159-6cf0c3230c2e@login.arakphone.ir:35700?security=reality&encryption=mlkem768x25519plus.native.0rtt.dsDDmDKJKgThF6AAP3iqzrHcEvmEJYUzMjxSjiUjox8&pbk=f8e7U845RGKpmyytOFJDyX-5lIKGQ_m2hGNyxoOIMho&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=4bd6ece62655eaca#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2IFdTLVRMUyB8IEBHaXZlVlBOIiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
+
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.50.195:443#%F0%9F%87%A9%F0%9F%87%AA%20TCP-None%20%7C%20%40GiveVPN
 
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.90.253:22223?encryption=none&security=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40DirectVPN
 
@@ -3593,4 +3579,6 @@ vless://766651c7-b5fa-4607-a1a9-2634bd41be23@login.arakphone.ir:5856?security=re
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@89.127.4.161:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 ss://YWVzLTI1Ni1nY206WEtGS2wyclVMaklwNzQ@185.226.172.8:8008#%F0%9F%8C%90%20TCP-None%20%7C%20%40vpnsal
+
+vless://31e34c54-4980-49ac-bc5d-c765fe8d5d68@trz.2drive.sbs:8880?security=reality&encryption=none&pbk=DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4&headerType=none&fp=chrome&spx=%2F14e1097f3537374&type=tcp&sni=stage.partners.nvbugs.nvidia.com&sid=3d97b991#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
