@@ -1,5 +1,13 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+trojan://unvyyx7n-ihw4-k7z0-hscl-ttfjl84r8o2f@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://mdv4sld7-e79c-mew5-z9ee-brix29en984n@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+vless://100cfbe2-afd5-40cf-84df-063b010ee759@194.233.67.103:2053?type=tcp&security=reality&sni=www.apple.com&pbk=un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI&sid=07a66150eac3db28#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+
+vless://7592ca5c-b352-4562-8856-a9c936a3331b@185.147.27.23:2083?type=tcp&security=reality&sni=frb1.hat.onl&fp=edge&flow=xtls-rprx-vision&pbk=LSatvkYtdgq5oND_moM9NRW-ZDbdlTvyX9gzeF9r3W8&sid=1cfdb63f3b860379#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@16b245t.us15.safetunn.shop:443?type=tcp&security=reality&sni=16b245t.us15.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&pbk=LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc&sid=3cf39a81d92c6ad4#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
 
 trojan://11sithup-j29a-s0ec-0xly-d6fbg9x8i8er@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
@@ -64,12 +72,6 @@ vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?security=re
 
 vless://7cfeb97e-a1d7-4a28-9bce-47b15eb12e43@login.arakphone.ir:20877?security=reality&encryption=mlkem768x25519plus.native.0rtt.x8gG46sgnzlkmCcqMSiaHnmUTYNAdKxyB0M1gK3FwQY&pbk=EUruIOHZUUUM2JKaBvHa45-IgEL-gJ-IXfv9kof0Fj8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=acf5cad48d9735b1#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40SimChin_ir
 
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40v2rayngvpn
-
-ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0%3D@213.176.92.148:40647#%F0%9F%8C%90%20TCP-None%20%7C%20%40v2rayngvpn
-
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40v2rayngvpn
-
 vless://096959ae-1104-40a6-b089-601c6606ad00@89.106.206.29:46039?encryption=none&security=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@eukhost.com:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#%F0%9F%87%AC%F0%9F%87%A7%20WS-TLS%20%7C%20%40v2nodes
@@ -97,6 +99,4 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=realit
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWZDBFQ1VsN1BZQkVrYXNKdnNlaDZ5cmNtMG5WeG5GVA==@shadow2.ultimatemann.ir:9595#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 vless://b548f8b8-3341-47fd-9031-249ab79806b2@arzoonitunel10.ultimatemann.ir:8888?encryption=mlkem768x25519plus.native.0rtt.XOuRJ8EyYpo1apVrxrH49OQ1rHZZGd8NFJq1JYfnRgE&security=reality&type=tcp&headerType=none&sni=telewebion.ir%3A443&fp=chrome&pbk=Aumfll3sv2CKBsLtj2Jo9T76gi-hJSjE6KlAdm3gYU4&sid=005e564e5fb40937#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@172.96.164.66:443?security=reality&encryption=none&pbk=3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usanode.velox-network.org&sid=a1ab5a56bcca12#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
