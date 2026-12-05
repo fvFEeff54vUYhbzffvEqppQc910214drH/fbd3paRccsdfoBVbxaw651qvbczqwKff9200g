@@ -1,8 +1,6 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:20302?encryption=none&type=tcp&sni=v2ray.x0netbot.net#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
-
-vless://193c06c0-152e-4653-974c-5b2bf02df754@204.11.2.50:4423?path=%2F&security=none&encryption=mlkem768x25519plus.native.0rtt.KlcoulekyxMmL2rjTgsD11-kuDIazvapIUX4Viaxi1E&host=duny.com&type=ws&flow=xtls-rprx-vision#%F0%9F%8C%90%20WS-None%20%7C%20%40filembad
+vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:20302?encryption=none&type=tcp&sni=v2ray.x0netbot.net#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40chillguy_vpn
 
 vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@193.202.113.122:443?security=reality&encryption=none&pbk=65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI&host=%2F%3F&headerType=none&fp=firefox&spx=%2Fv%2F7zpmbwgqop3kg&type=tcp&flow=xtls-rprx-vision&sni=170.0.0.192.in-addr.arpa&sid=ee169e93d3c277a1#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
 
@@ -507,6 +505,8 @@ vless://e253d554-8b82-480f-9bee-1a42d6fd89d6@login.arakphone.ir:35700?security=r
 vless://501a2da5-cb22-4a3f-915e-e3b821d1d62d@87.199.205.28:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vkvd754.okcdn.ru&fp=chrome&pbk=W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw&sid=ef1d3554c652a436&type=tcp&headerType=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@185.255.115.181:443?security=reality&type=tcp&packetEncoding=xudp&sni=4935e4t.de25.h1clayd.click&fp=firefox&flow=xtls-rprx-vision&sid=6976d670818644cc&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&encryption=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://193c06c0-152e-4653-974c-5b2bf02df754@204.11.2.50:4423?encryption=mlkem768x25519plus.native.0rtt.KlcoulekyxMmL2rjTgsD11-kuDIazvapIUX4Viaxi1E&flow=xtls-rprx-vision&type=ws&host=duny.com&path=/&security=none#%F0%9F%8C%90%20WS-None%20%7C%20%40filembad
 
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&type=tcp&packetEncoding=xudp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&encryption=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
@@ -3577,4 +3577,8 @@ vless://355f7f07-352c-452e-a628-c357380f8034@93.183.86.241:443?security=reality&
 vless://a9c9efca-446f-4802-a63a-a1f991111d4e@136.148.77.240:443?type=tcp&security=reality&sni=45.kiska.lol&fp=firefox&flow=xtls-rprx-vision&pbk=0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ&sid=a150dff4#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://085537b0-9060-48a2-b6bc-4fe6ba71c802@54.37.136.194:2053?security=reality&encryption=none&pbk=pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8&headerType=&type=tcp&sni=www.apple.com&sid=cc7bef2d25bcaed0#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
+
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://2b8588f9-ae0f-4ed7-a250-273f10827230@fdn10.code-academy.ir:8080?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
