@@ -6108,3 +6108,13 @@ vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:2087?fp=qq&type=tcp&pbk
 
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?allowInsecure=0&headerType=none&encryption=none&insecure=0&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20TCP-TLS%20%7C%20%40LonUp_M
 
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFRDUC1Ob25lIHwgQGZpbGVtYmFkIiwiYWRkIjoiZ2Vhc2lhLmV4dHJhc2VydmljZXMuaXIiLCJwb3J0IjoiNDY2NzAiLCJpZCI6IjRjM2I5Y2I2LTIyNTMtNGRkMC05N2E5LTIxNzg0Y2Q1NDVhNiIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ==
+
+vmess://eyJhZGQiOiAibWFoZGl0c3QzLmdvYWxpci5jby51ayIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaWQiOiAiZmE3NTIxYzUtNmQwNS00YTc4LWFiNDgtZGEyYjcwYTJlMTk3IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwY3MiOiAiIiwgInBvcnQiOiAiMjA1MyIsICJwcyI6IFvwn4+BXXQubWUvQ29uZmlnc0h1YiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9#None%20TCP-None%20%7C%20%40filembad
+
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&type=ws&sni=upload.plumstatic.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:7104?security=none&encryption=mlkem768x25519plus.native.0rtt.lXMpLI-LCCQcAwGmEUL-XsrmINXrvu3QRABFcwGQzSk&host=amp-api-edge.apps.apple.com&headerType=http&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=%2Fxh&security=tls&alpn=h2&encryption=none&host=ch2.skskks.top&fp=firefox&type=xhttp&sni=ch2.skskks.top#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
+
