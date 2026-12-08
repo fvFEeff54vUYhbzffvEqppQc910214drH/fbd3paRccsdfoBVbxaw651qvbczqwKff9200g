@@ -4848,3 +4848,5 @@ vless://5eaf9315-d9ea-4507-bbea-4582c78949a2@2.56.126.133:777?encryption=none&se
 
 vless://93e81c90-4691-4003-85d1-1f04706f0da3@static.89.109.98.91.clients.your-server.de:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.162.118.47.78.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20TCP-TLS%20%7C%20%40LonUp_M
 
+vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?path=%2F&security=tls&encryption=none&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#%F0%9F%8C%90%20WS-TLS%20%7C%20%40v2rayngvpn
+
