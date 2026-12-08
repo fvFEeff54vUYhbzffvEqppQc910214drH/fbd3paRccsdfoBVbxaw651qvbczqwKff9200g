@@ -1,17 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@147.45.210.139:443?security=reality&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&type=tcp&sni=dl-cdn.alpinelinux.org#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40Tunder_vpn
-
-trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=v2.bitfabric.cam#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40Tunder_vpn
-
-vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?security=reality&encryption=none&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=plh.rawivpn.com&sid=b3acdce4e71e4082#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40Tunder_vpn
-
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@176.108.245.73:443?security=reality&encryption=none&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=pawuk.belka.tv&sid=a9dc98a7dc87a7dc#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40Tunder_vpn
-
-vless://fafb42e6-7d81-40aa-bf4d-e849f4136a5b@45.15.186.177:23545?security=reality&encryption=none&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-1.udpstream.shop&sid=4c9499e6fc251e0c#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40Tunder_vpn
-
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&type=grpc&security=tls&mode=gun&sni=pl2.omgcloud.ru&fp=firefox#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40chillguy_vpn
-
 vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
 
 vless://ccb8ff48-3934-4250-b4ec-bb76b95d154f@153.52.143.118:443?security=reality&encryption=none&pbk=NaCZ-sS4poEbFwKmD7ePAVyc5OhHxsD9nkAStjXkoWs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=de2.fox-lisa.ru&sid=027af64166562b09#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
@@ -187,6 +175,8 @@ vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?mode=auto&path=%2F
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40V2RAYROZ
 
 vmess://eyJhZGQiOiIxODguMTE0Ljk2LjEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBWMlJBWVJPWiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==
+
+vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?security=reality&encryption=none&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=plh.rawivpn.com&sid=b3acdce4e71e4082#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40v2rayngvpn
 
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@chatgpt.com:443?path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&encryption=none&host=sinavm2.soft10.ir&fp=chrome&type=ws&allowInsecure=0&sni=sinavm2.soft10.ir#%F0%9F%8C%90%20WS-TLS%20%7C%20%40v2rayngvpn
 
@@ -1961,6 +1951,8 @@ vless://c019cd00-06cb-4e92-8cac-f23b1888b27f@5.83.134.143:890?encryption=none&fl
 vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&sid=896ca4&type=tcp&headerType=http&host=technolife.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40daily_configs
 
 vless://b9ede7a5-5b4b-4aee-ac37-2c307e587e47@104.21.77.142:2096?fp=safari&host=courses.mftplus.qzz.io&path=%2FeyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3D&security=tls&sni=courses.mftplus.qzz.io&type=ws#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@176.108.245.73:443?security=reality&encryption=none&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=pawuk.belka.tv&sid=a9dc98a7dc87a7dc#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@13.141.36.63:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=4935e4t.de25.h1clayd.click&fp=firefox&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc&type=tcp&headerType=none&host=4935e4t.de25.h1clayd.click&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20TCP-Reality%20%7C%20%40v2nodes
 
@@ -5649,4 +5641,10 @@ vmess://eyJhZGQiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJhaWQiOiIwIiwiYWxwbiI6
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?flow=xtls-rprx-vision&fp=chrome&host=www.cloudflare.com&path=/&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3NzBiYTdmOWNlZTk0ODUxOGNiN2QxN2I2ODdlMDU0Mg==@172.237.73.233:1080#%F0%9F%87%B8%F0%9F%87%AC%20TCP-None%20%7C%20%40LonUp_M
+
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40v2rayngvpn
+
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@nl-egl-1.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40v2rayngvpn
+
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@8.209.65.214:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40v2rayngvpn
 
