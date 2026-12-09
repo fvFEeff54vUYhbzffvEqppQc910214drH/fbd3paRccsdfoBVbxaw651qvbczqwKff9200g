@@ -4,3 +4,21 @@ vless://ba3fc1a2-fdf3-4108-9d3f-c8b06c489220@eksodivpn.cc.cd:17930?mode=auto&pat
 
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?security=tls&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=kuruish.org#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
 
+vmess://eyJhZGQiOiAiMTg4LjExNC45Ni4yIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogInd3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsICJpZCI6ICI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdHJ1dGgiLCAicGNzIjogIiIsICJwb3J0IjogIjQ0MyIsICJwcyI6IFvwn4+BXXQubWUvQ29uZmlnc0h1YiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICItLS0iLCAidiI6ICIyIiwgInZjbiI6ICIifQ==#None%20TCP-None%20%7C%20%40filembad
+
+vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@167.233.170.35:3389?security=reality&alpn=h2%2Ch3%2Chttp%2F1.1&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=firefox&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?security=reality&fp=firefox&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&sid=85338d3f6157600a&sni=www.microsoft.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@fi-hel-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40chillguy_vpn
+
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=firefox&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40chillguy_vpn
+
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@fi-hel-1.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
+
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@fi-hel-1.opentun.net:2053?mode=auto&path=%2Fopentun-xhttp&security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&host=www.bing.com&fp=firefox&spx=%2F&type=xhttp&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40chillguy_vpn
+
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:2053?mode=auto&path=%2Fopentun-xhttp&security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&host=www.bing.com&fp=chrome&spx=%2F&type=xhttp&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40chillguy_vpn
+
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
+
