@@ -52,3 +52,11 @@ trojan://rgdaux3p-p10f-yiqu-e83m-r4k9dsp28f9s@127.0.0.1:4080?security=tls&type=t
 
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?sni=0o3vr2n5k2.bpuk2026.top&peer=0o3vr2n5k2.bpuk2026.top&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
+vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiL3dzP2VkPTIwNDgiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6Ilx1ZDgzY1x1ZGYxMCBUQ1AtTm9uZSB8IEBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOiJub25lIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+
+vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&encryption=none&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=firefox&sni=api-v1-6b18d7ee.sirius.com.de&alpn=h2#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?encryption=none&security=tls&fp=chrome&insecure=1&allowInsecure=1&type=tcp&headerType=none#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
