@@ -1,15 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-trojan://nj1of5ji-3igq-3xuk-l1bo-2ce3tbnb2i1t@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://va9sofdt-wr8x-s1il-mlw6-8hzneoxiajeg@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://garqf1tc-mmxn-14ic-s8pr-4r262ldvgomr@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-vless://7a87ea64-2889-4a45-a94c-10633df85b5c@sanaeipanel.vudfaro.ir:443?security=reality&pbk=tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo&fp=chrome&spx=%2FGW1u3zBe9ApCf78&sni=aparat.com&sid=9678f70a3852#%F0%9F%87%A9%F0%9F%87%AA%20TCP-Reality%20%7C%20%40LonUp_M
-
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@170.114.45.239:2095?path=%2F&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20HTTPUpgrade-None%20%7C%20%40LonUp_M
-
 vless://e22e58e8-6834-4d09-896f-b49e0099062c@DEONE.zqpm.ir:22421?encryption=none&security=reality&type=tcp&headerType=none&sni=yahoo.com&fp=chrome&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&sid=2efbb0033df59520#%F0%9F%87%A9%F0%9F%87%AA%20TCP-Reality%20%7C%20%40LonUp_M
 
 vless://ef05d108-108d-42af-a6e4-95fa1f24fbf1@DEONE.zqpm.ir:22421?encryption=none&security=reality&type=tcp&headerType=none&sni=yahoo.com&fp=chrome&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&sid=2efbb0033df59520#%F0%9F%87%A9%F0%9F%87%AA%20TCP-Reality%20%7C%20%40LonUp_M
@@ -25,16 +15,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.39.38:22222?encryption=none&s
 vless://5ab38e04-a7f3-4067-be05-f8f26f14ca47@3.132.11.169:2087?alpn=h2%2Chttp%2F1.1%2Ch3&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22clients%22%3A%5B%5B%7B%22delay%22%3A0%2C%22packet%22%3A%22uRHFQ4yLmw0cDrNduMQg8Q%3D%3D%22%2C%22type%22%3A%22base64%22%7D%5D%5D%2C%22errors%22%3A%5B%5D%2C%22servers%22%3A%5B%5B%7B%22delay%22%3A1%2C%22packet%22%3A%22%22%2C%22type%22%3A%22str%22%7D%5D%5D%7D%2C%22type%22%3A%22header-custom%22%7D%5D%7D&fp=chrome&ech=AGn%2BDQBlAAAgACAuBa92sOe2ThetfmHi5AJrOk27hHNsSRHeAsvpiemlLwAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADABZkbC5ibHVlbmV0ZG0uZHBkbnMub3JnAAA%3D&type=xhttp&sni=dl.bluenetdm.dpdns.org&mode=packet-up&path=%2Fmobile-review%2F472202-top-2026-camera-phone-blind-test%2F&security=tls&encryption=mlkem768x25519plus.native.0rtt.aU2L7qYajslrQN0kq2514OTrGnsKKGNEf9E_s4rMfzI&extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22250-1200%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%223200%22%2C%22maxConcurrency%22%3A%2264%22%2C%22maxConnections%22%3A0%7D%7D&insecure=0&host=dl.bluenetdm.dpdns.org&allowInsecure=0#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
 
 vless://5ab38e04-a7f3-4067-be05-f8f26f14ca47@3.132.11.169:8443?fp=chrome&type=xhttp&sni=www.sony.com.ec&sid=38d57da6c6&mode=packet-up&path=%2Flaptop-review%2F471446-mac-mini-m6-review%2F&security=reality&pqv=Zcy67EAkfGZCOjqHcJB1K4XRp8V448TTSroZ9H8BGZ0HuXX1AnsQoeqmY3JL1WG4coFdrDdruLjyWbewUpHYkY0D7N28hciDcU_heFj3NxoSz4A2su5oL5EW_oJ_jMJXyeIDjWRBqQbzDHCBM0TogL1kRHk2pJ1pbYA13vLSXpxn5G2CfTUS83uquS7LEedZZMa_Cqp7oUSfZ8NI_IgJB6xP8wiaxTp0X-IHEcCcSzGMr2sZ_hToebyUorzzg2dfz_iBtmJzRj7Cx__hB37dMEbeAi9z3UxJwAtIxahn7-zf_xrYKXmAqJMLnGv5MAGI9blDYO_67QX8V35yGz0ejr-24UpAwQHTb7b7tZ9YyNC4hjT16yEmXka_1orc8HHAT5FWu2j6WcgZ205DlBYyUOOf04KgV8eWaPx0WXaWgC2N-y8LkLFMFAfREpPxxmATCYZLOfrsiZYcKV07rICA1CWtTVxDG026b91zqbV2yWHMKquD7VFrtTw0noTPNnM6y4p28Q93q_A4EgzrSh8FEc_0YR5JgCsVIG4q7kt-1k89fryOVQ5NKJzOT29j3bJ1w3mqEfL-7JX4Jd1UDZn9LZUy9Ff-7apbC9G5CqYvMUsmkdsqLZ0ZrtcB-rmqTOIN30XIHAygqYH7FxBmNbm5f_o0rSE1cQbrLzhfNbet2WnW98khzHOAaLkQwv7kC2PPzRf8CgCRGtfPBcHzkKZyifpHPFh3qQYT6RwDZn6cH8XsjC8emdDeyYDkLCAg9bGoP34xsCDPfW1NqaUseN0jfoA_yPTAMeMerpvBtKDuXGJq1LT43GBgusH9ofAWphV9tHk8ibRxXD2Iw9C9Jq8_UX_rnqkPl_GNGvPpIvi-ucAUN47MCUpegHtF3mgcsIwjA5uCRjUCoiWkwQTe4JnS6UKrRdukDL4OOwAfAhsvhKJ4rV3arn8SC035vX3lryM5x4L7ctxN7wXlsP5W0mZF4tEGTHCqtDDRCK-CWP5aglecfZ2axZyfmsmWF1dI59TortsP493qaMI4ne30ocBsOBcB1xrjFbdv48nk4oKXVSM_u0W2S-s2UXd-t6x9Xd0Hry--91sa8Qm2zV-DpDLmQ1QF1kbgk8FG4y5qMyufzDPEuV2u2U7JF-lqN7c1jXndZxKGGc0N-q4UB6EZywxn80f0M3EOdkn3MS8vkJptZnjN_yz9g8qqFld_04Knrfsgy3N5oigZsdWqPKMwLxlxFn5fQiZiTaSFSD2UTiNetlkqjV_3zUcxVBxceQicoTHS51jwUt0REsxxZN9LsfabKUQOb_lCAmWSEHBqP1gkIt1AzjvW0sX7Sk9fnH9CLo5TX2Adc988q3rmYzqgd0PCenuP8_VzTKkEjQCyGNKh4YXPGTYG7aJ7LZ6ahKs-sRkTN8yTbAoFCDYXaN8w4P8sXHJL50gf_n9fy4VmpcBucM6e2l9HQF2a1LblMYffwKsZoM-Zi3c_jfbxU4UeQoHuc6KpmNkh8c5J7arohx1kboD-Lqx64zw2iD6yw2mVgMM3FUT6rKihTP9DDmOi1wjq9tC3VDA6WKQ1Rr8YCRND3AZZhrXmAUHwomjyp0xQ9uTG5nn8IRHcAhhLofzmSSvgxnSUTsWJVyhVXf0P9PQjpc5wV6pXgBieLvur7feGjWTQ8NfL0ZnJMgz27Tmj6-dDg8fHboBjGiY2hbztsffC24bUAvObEuShPYdKolRLVlKTTi53uo_VgA14Znm_Cantgs7pDd09_WKfvRxD18X6vcne_y1a29M646QqcmSO2tgGEo3GlAaT_ubdRy8MyWhLFa-sw9W1_dkxrDI2WdCTaG1qm-u53kO48prIjn6rGzdgPQd9a3ZU6uEar1arE42kTEkuaPDuMiu0FTG4hLfnc22OSwTgoWbU-ycZ_gh5efh1n8IRDbhh74zYJewChtyL9XiBH7lj4Vs8_kmbNll58jod9fj5GePO2S2v-TGAm4Ibfd0ya2_GkgVjpSzZ1lKfbTlelL0KOWDBGVRD5nB9RChVs41urEphsi07SQ7lUBj5mBzBiIghVT1ztE-pBplvpbiKV70db6wz2sOY3RkHYIavTL0mL9RzmNYI0-wT37U5iDkF1-OdgaoRaaSm4oeiCbGRylAG5N_hZiR40clZBQwUFlYC5okqKrHzmFVSjHTaHpqso_5IA43HR_Gf4o-B8Whbh-Td39byDSgt2L9IG8IQSFchfP8EoBGm5xLhg4S89M3eCAGtGoAhmMyHUZuOc5KsCs6E-qNE1cjm8StZW4FUpCkBh6wMabze0eaJaCY06YFJ3NGv_N4SJaml1m3dd4kFE4hGrT291YAF7lHtR0-n1VSXP4P_ax1g1uODlMnNOceu0omWWsorDkfvWZAFa1AAFHJJRJB-O7L9gOei8dqjtkFUgDESz1CZipR2czlc_bq0DD8C4CXURJ05iUlfe-DPcpaiyB_f8TfndiEvLKxnF821feuEuj96uNtlgcmii_WVdgSSmvwARsZVKqFXCPHt7--gynGT4y6daXKjDBDwiCu0xrxFNH_yZdsmgLOINLP1mgf3_OCJf1IQAEohDHwhH_ylcr2rsQdwjjycbmA&encryption=mlkem768x25519plus.native.0rtt.NCFL-E6iVSsFIGFLa9q-PXtRJKVCnK89ORzCb7Cn5AI&extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22250-1200%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%223200%22%2C%22maxConcurrency%22%3A%2264%22%2C%22maxConnections%22%3A0%7D%7D&pbk=57-6IFpmyxJkp6Krn8q1psCxNMXbOonFHEMJ44Ihr20&host=dl.bluenetdm.dpdns.org&spx=%2F5afdd58734c6456#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40filembad
-
-vless://e42b7d8e-7754-462a-8385-577de9fd117b@84.75.64.253:443?security=reality&sni=ad6bb4g.fi21.hopnode.icu&fp=firefox&pbk=rkax-LU-XEcZT3AWVKkSZPb17QpoSHJcU3yAGcQlmSo&sid=5b16341515b4d808&type=grpc&serviceName=7fd13c9b9cee#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40filembad
-
-vless://06285b43-b428-4512-9e49-715154406d4a@escloud.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&security=reality&sid=1ef6fb49&sni=escloud.msemse.ru&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&security=reality&sid=abcdef&sni=www.cloudflare.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-vless://26843758-24de-4f76-b5d0-624038e353c4@153.56.229.218:443?security=reality&type=tcp&packetEncoding=xudp&sni=71b840t.de7.h1clayd.click&fp=firefox&sid=e572b6579ea525d4&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&encryption=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://1ac8ca0b-02f6-43e8-acf6-3221e43bd132@sos.v4.rnpteam.com:443?encryption=none&security=tls&type=ws&headerType=none&path=%2F&host=force6-xn.xelfona.ir&sni=force6-xn.xelfona.ir&pcs=c257d04f6893b816f5e1eb1d16ecec95b9bc4eba81ef503ed586ceeb110903d4&pinSHA256=c257d04f6893b816f5e1eb1d16ecec95b9bc4eba81ef503ed586ceeb110903d4#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
@@ -99,4 +79,24 @@ vless://30097cbb-1ea2-49d5-b2bf-e6dd86d7d89b@a.servernettt.ir:23455?security=rea
 vmess://eyJhZGQiOiIxNjUuMTU0LjI0NC4xMDAiLCJhaWQiOjIsImhvc3QiOiIiLCJpZCI6IjJjYzEwZjljLWZiMDItM2U0NS1iNjE5LWMzYjk4Y2RlOTEyYSIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0Ijo0NDMsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=
 
 vless://1ac8ca0b-02f6-43e8-acf6-3221e43bd132@sos.v4.rnpteam.com:443?pcs=c257d04f6893b816f5e1eb1d16ecec95b9bc4eba81ef503ed586ceeb110903d4&path=%2F&security=tls&encryption=none&insecure=0&host=force6-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force6-xn.xelfona.ir#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFVVhvR1lVVmVOSWlLa1Y5NUxiV0N3VmdDNHRwZFNBZQ%3D%3D@t.servernettt.ir:23564#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@direct-turkey.gamecenter-apple.info:443?insecure=0&sni=direct-turkey.gamecenter-apple.info&fp=ios&alpn=http%2F1.1&path=%2F2PDrNF7CCXQrRUSXflJ1Mw3l&allowInsecure=0&type=ws&security=tls&host=direct-turkey.gamecenter-apple.info&encryption=none#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+trojan://aof3pkde-n6aa-fswz-u0mu-3rkgkomaj2a8@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://lfa73rci-ms4y-awmh-x2uv-1jngiuis5scs@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://z0ozavhs-ba5p-n60k-km1z-2talgm20wy5n@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+vless://027db9ca-d060-4148-9a36-33e1c0bf5267@212.87.222.53:443?type=xhttp&security=reality&path=/45038d4f0df1&sni=a54ef1x.fi19.h1clayd.shop&pbk=DoDHQ6sgv2-RjNBmxHH5igEP_z6eydjivGb1OxU1oUU&sid=0b8d439fb85cc389#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40RONINVPN1
+
+vless://920b3cd9-4f82-4669-bbd2-d4a28b9052c6@146.103.40.91:9543?type=tcp&security=reality&sni=storage.yandexcloud.net&fp=firefox&flow=xtls-rprx-vision&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+
+vless://ad3f4a0a-a89f-498e-9869-a93c8fa185b1@91.107.179.0:10105?type=tcp&security=reality&sni=play.google.com&flow=xtls-rprx-vision&pbk=PFC3JN1er1JE2vAemwRhNjewz8I4NUWP4XHf2Dza4Es&sid=12e321badd07906e#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+
+trojan://pn0moqhr-44po-fs4b-oce2-sjnqgdtx7ssj@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://dpsho7za-8d8j-es2y-baqj-mxmiqm1sa05m@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
