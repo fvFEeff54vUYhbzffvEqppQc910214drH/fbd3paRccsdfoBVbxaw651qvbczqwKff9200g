@@ -10,3 +10,19 @@ vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.52:443?security=reality&e
 
 hy2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#%F0%9F%8C%90%20Hysteria-TLS%20%7C%20%40RONINVPN1
 
+vless://d5e99617-9ced-4ce6-b245-b29fbde535da@185.177.73.146:443?security=reality&encryption=none&pbk=1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=288eaa92#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&host=wccfu-ru-79dc.my-fade.cloud&headerType=none&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=1&type=ws&allowInsecure=1&sni=res.plumstatic.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=1&fp=chrome&type=ws&allowInsecure=1&sni=res.plumstatic.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://dc0b32b1-3a6d-4a9c-8b88-66146bc4f4d8@static.55.102.98.91.clients.your-server.de:443?mode=auto&path=%2Fgxheb7e4d&security=tls&alpn=h2&encryption=none&insecure=0&host=dediextern.your-server.de&fp=chrome&type=xhttp&allowInsecure=0&sni=static.55.102.98.91.clients.your-server.de#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
+
+vless://dc0b32b1-3a6d-4a9c-8b88-66146bc4f4d8@static.84.211.109.65.clients.your-server.de:443?mode=auto&path=%2Fgxh&security=tls&alpn=h2&encryption=none&insecure=0&host=dediextern.your-server.de&fp=chrome&type=xhttp&allowInsecure=0&sni=static.84.211.109.65.clients.your-server.de#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
+
+vless://dc0b32b1-3a6d-00ff-8b88-66146bc4f4d8@raaz.vsida.ir:22?security=&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
