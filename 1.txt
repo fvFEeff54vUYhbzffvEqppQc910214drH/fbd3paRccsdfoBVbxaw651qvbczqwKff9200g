@@ -1,5 +1,7 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+vless://837ed6e3-e711-0003-b141-26d629470ead@ru1.venturavpn.club:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=ru1.venturavpn.club&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
 ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@151.241.19.29:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 vless://e91a08fa-f796-45e9-a55d-a9c814ccb556@31.76.39.74:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=randomized&sni=dol.roytg.com&pbk=2kMtZ2qV1FEFz32rxNy36YhgkogRnwtufucgy0drrSw&sid=fc5009f0c25385e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
@@ -48,14 +50,6 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.173.205.64:443?path=%2F&security
 
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0%3D@3.250.226.227:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
-vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiSVJBTl9WMlBJTkdAIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ#None%20TCP-None%20%7C%20%40filembad
-
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40filembad
-
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40filembad
-
-vmess://eyJhZGQiOiIxODguMTE0Ljk2LjEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
-
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@90.98.22.83:443?encryption=none&type=xhttp&security=tls&path=%2F&host=rqslr1uq7nke.global.ssl.fastly.net&mode=packet-up&sni=office.net&fp=chrome&insecure=1&allowInsecure=1#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#%F0%9F%87%B3%F0%9F%87%B1%20TCP-None%20%7C%20%40LonUp_M
@@ -99,4 +93,10 @@ ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ%3D%3D@82.38.31.189:8
 vless://d85af01c-6bfc-4ea1-ac6d-ec8229b3b867@docs.mossgate-assets.com:443?flow=xtls-rprx-vision&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&security=reality&sid=d447273a3210d43c&sni=docs.mossgate-assets.com&type=raw#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@kdym64e4.edgecdn.pro:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&encryption=none&extra=%7B%22xmux%22%3A%20%7B%22cMaxReuseTimes%22%3A%20%2264-128%22%2C%20%22maxConcurrency%22%3A%20%2216-32%22%2C%20%22maxConnections%22%3A%200%7D%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMinPostsIntervalMs%22%3A%2030%7D&host=warmgull.com&fp=firefox&type=xhttp&sni=warmgull.com#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
+
+vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?security=tls&encryption=none&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api-v2.adhara.gripe#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:8443?security=reality&encryption=none&pbk=1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.oxaeprivett.online&sid=a1b2c3d4e5f601#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0%3D@34.249.66.115:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
