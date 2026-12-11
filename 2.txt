@@ -1,5 +1,17 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+trojan://fhczvrt8-ho1l-qw5e-y5d7-tidzgr6vuuv3@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://xmnczs0s-5ltj-2qu6-jtlp-rtsrop3rmhqh@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://jmfu0d0e-xpxq-og85-208c-o6hmgerdr745@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFdTLU5vbmUgfCBAUk9OSU5WUE4xIiwiYWRkIjoiMTU0LjkuMjQ5Ljc3IiwicG9ydCI6MjAyNDQsImlkIjoiYjA4NWQ4ZTYtNDJjMS00ZDI0LTlkODgtZjU1ZWM1YjY4ODQyIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIxNTQuOS4yNDkuNzciLCJwYXRoIjoiL2IwODVkOGU2Iiwic25pIjoiMTU0LjkuMjQ5Ljc3In0=
+
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBST05JTlZQTjEiLCJhZGQiOiIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsInBvcnQiOjQ0MywiaWQiOiIwMjEyZmFiNS1lOTNjLTQ5MDQtYjdhOC0xODdmZDUzNWYzNTQiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsImhvc3QiOiIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsInBhdGgiOiIvUDg3OW10Q29IUXFhV082N3FFYU1JTloxIiwidGxzIjoidGxzIiwic25pIjoiM3NkZmd2Y3h4eC45MzgucHAudWEifQ==
+
+trojan://xi4urdby-zgbh-qur3-65rl-rxr3xfbbyyci@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
 trojan://v97jf05d-xjf8-ydls-1ke8-7s04reibkxs6@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
 trojan://0vl6i4ti-o71u-0ucu-5orx-odji984ruo3n@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
@@ -104,13 +116,19 @@ vless://aede9283-6e2e-44b2-9aea-565434aab6d0@hostelers-vocatives.freevideochats.
 
 vless://20ca5934-3105-4861-a978-bce91b0561c8@185.147.159.84:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=AAlIIQrhzU8TznI-o3ShM0SM6bXXAv4iFsxUdiXQH3I&sid=cac78cc52714d871&type=tcp&headerType=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40daily_configs
 
-vless://9954bea0-c285-466a-a202-56be02073c0a@jp-05.xinghang.org:443?security=reality&type=tcp&packetEncoding=none&sni=jp-05.xinghang.org&fp=chrome&flow=xtls-rprx-vision&sid=4660724f5d483c78&pbk=32VS_awVlmhFSKWgI4sVkcsSFpegMj0umQY0VHUuWAU#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+vless://20ca5934-3105-4861-a978-bce91b0561c8@185.147.159.84:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=AAlIIQrhzU8TznI-o3ShM0SM6bXXAv4iFsxUdiXQH3I&sid=cac78cc52714d871&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
-vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=safari&spx=%2Fv%2F7zpgq7humsv6y&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40filembad
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=ogbudcl.physics.rest&security=reality&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40filembad
+vless://adb6dbbd-b9bb-4ba9-bf4c-474f58b049db@mych.lostgaming.ir:2626?mode=auto&path=%2FDeliveryxut%2F%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.lXgnMVFwg4gX2HKZIPtjlSNS_QzQjs_uklSPbTzImgo&pbk=3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU&host=channel.varna-rp.ir&fp=chrome&type=xhttp&sni=Aparat.com&sid=d730b1113d638b44#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40filembad
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&alpn=http%2F1.1&encryption=none&fp=firefox&type=ws&sni=d.nehtar.ru#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ%3D%3D@135.148.42.13:8388#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40LonUp_M
+
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.100.157:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20TCP-None%20%7C%20%40LonUp_M
+
+vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2119?security=reality&encryption=none&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=s3-msk.storage.bymsystems.uk&sid=9141cf074f5a8f54#%F0%9F%87%B7%F0%9F%87%BA%20TCP-Reality%20%7C%20%40LonUp_M
+
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGYwXHVkODNjXHVkZGZmIFdTLU5vbmUgfCBATG9uVXBfTSIsImFkZCI6IjM4LjEwNy4yMzQuNTciLCJwb3J0IjoiODAiLCJpZCI6IjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIzOC4xMDcuMjM0LjU3IiwicGF0aCI6Ii92bWVzcy8iLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ==
 
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.173.205.64:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d3hyb2kq2ef9jr.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d3hyb2kq2ef9jr.cloudfront.net#%F0%9F%8C%90%20WS-TLS%20%7C%20%40mtmvpn
 
@@ -283,16 +301,4 @@ vless://75985152-e16e-4a48-87ff-35c2615e0ab5@147.45.46.157:8443?type=tcp&securit
 vless://02232470-5937-4c7c-afc9-b028fd4f5f2d@159.69.101.224:443?type=tcp&security=reality&sni=tgju.org&fp=chrome&flow=xtls-rprx-vision&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&sid=b1c9c3d3cc3b662b#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
 
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@179.254.115.194:8443?type=tcp&security=reality&sni=www.oxaeprivett.ru&fp=randomized&flow=xtls-rprx-vision&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
-
-trojan://fhczvrt8-ho1l-qw5e-y5d7-tidzgr6vuuv3@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://xmnczs0s-5ltj-2qu6-jtlp-rtsrop3rmhqh@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://jmfu0d0e-xpxq-og85-208c-o6hmgerdr745@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFdTLU5vbmUgfCBAUk9OSU5WUE4xIiwiYWRkIjoiMTU0LjkuMjQ5Ljc3IiwicG9ydCI6MjAyNDQsImlkIjoiYjA4NWQ4ZTYtNDJjMS00ZDI0LTlkODgtZjU1ZWM1YjY4ODQyIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIxNTQuOS4yNDkuNzciLCJwYXRoIjoiL2IwODVkOGU2Iiwic25pIjoiMTU0LjkuMjQ5Ljc3In0=
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBST05JTlZQTjEiLCJhZGQiOiIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsInBvcnQiOjQ0MywiaWQiOiIwMjEyZmFiNS1lOTNjLTQ5MDQtYjdhOC0xODdmZDUzNWYzNTQiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsImhvc3QiOiIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsInBhdGgiOiIvUDg3OW10Q29IUXFhV082N3FFYU1JTloxIiwidGxzIjoidGxzIiwic25pIjoiM3NkZmd2Y3h4eC45MzgucHAudWEifQ==
-
-trojan://xi4urdby-zgbh-qur3-65rl-rxr3xfbbyyci@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
