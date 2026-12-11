@@ -36,3 +36,27 @@ vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@ee-nts.meltun.org:2053?encryption=n
 
 vless://a44962fc-2ff3-43a8-b91c-ef9e24043c86@www.wjzhx.com:443?path=%2Fwss&security=tls&alpn=http%2F1.1&encryption=mlkem768x25519plus.native.0rtt.BgtF_DA7ib6acRDhahgcWsFmERWGlSvmGfXr6STzqQg&insecure=0&host=d3w.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=www.wjzhx.com#%F0%9F%87%B8%F0%9F%87%AC%20WS-TLS%20%7C%20%40LonUp_M
 
+vless://2f9c84f8-0b0d-00ff-a40b-9f14a6fae12d@raaz.vsida.ir:22?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:2083?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=tgju.org&pbk=7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY&sid=e17a4b39c5853660#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?flow=xtls-rprx-vision&type=tcp&headerType=none&security=tls&sni=direct.tkteam-shop.com&fp=chrome#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.246:9543?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=storage.yandexcloud.net&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://9df8abae-763c-0007-90d1-1bb7955dbd9c@dev.rivenbrook.com:22?flow=&type=tcp&headerType=http&host=chatgpt.com&path=&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://9df8abae-763c-000c-90d1-1bb7955dbd9c@raaz.vsida.ir:22?flow=&type=tcp&headerType=http&host=chess.com&path=&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://9df8abae-763c-00ff-90d1-1bb7955dbd9c@cdn.vsida.ir:25565?flow=&type=tcp&headerType=http&host=chess.com&path=&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://9df8abae-763c-0004-90d1-1bb7955dbd9c@cdn.vsida.ir:25565?flow=&type=tcp&headerType=http&host=chatgpt.com&path=&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://9df8abae-763c-000e-90d1-1bb7955dbd9c@raaz.vsida.ir:22?flow=&type=tcp&headerType=http&host=chess.com&path=&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.244:9543?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=storage.yandexcloud.net&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@1y1q6-de2.happy-cozy.com:443?flow=&type=tcp&headerType=none&security=reality&fp=firefox&sni=deepl.com&pbk=7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU&sid=0b13a6123f41#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=de.stream-node6.com&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&sid=98753667b2406829#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
