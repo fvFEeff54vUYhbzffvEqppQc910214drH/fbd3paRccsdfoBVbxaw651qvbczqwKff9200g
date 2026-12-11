@@ -1,7 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.32.57:8443?mode=gun&security=reality&encryption=none&pbk=XYm7R6nPl8SAPNVm2caC7OhYhff_Yzas7eyG51Q99AQ&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40v2ray_freex
-
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&type=tcp&packetEncoding=xudp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://FCEAD694-2E27-4EEB-8836-9D4ACF3E028B@45.131.4.255:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=ws.liuzedong.ltd&type=ws&allowInsecure=0&sni=ws.liuzedong.ltd#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
@@ -393,6 +391,8 @@ vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?security=reality&
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=random&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%87%B7%F0%9F%87%BA%20GRPC-Reality%20%7C%20%40ConfigV2rayNG
 
 vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40ConfigV2rayNG
+
+vless://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.32.57:8443?mode=gun&security=reality&encryption=none&pbk=XYm7R6nPl8SAPNVm2caC7OhYhff_Yzas7eyG51Q99AQ&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40ConfigV2rayNG
 
 vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=assets0949de8b9829&allowInsecure=0&sni=lond-1.turbo-tunnel.com#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40ConfigV2rayNG
 
@@ -6449,4 +6449,6 @@ vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d3o03cukaajh88.cloudfront.net:443?p
 vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d1vz8dy683j0c3.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d1vz8dy683j0c3.cloudfront.net#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
 vless://22aedab0-a9f2-4870-8dd1-4e16833c2b31@trtn.fusetea.ir:4545?encryption=none&security=reality&type=xhttp&headerType=none&path=%2F&mode=auto&sni=www.aparat.com&fp=chrome&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&sid=1d1307693a8f18f9#%F0%9F%87%B9%F0%9F%87%B7%20XHTTP-Reality%20%7C%20%40LonUp_M
+
+vless://c1d62f10-4bfd-46b9-b948-bc0e2a0ecd56@dl.tak2.uploadeliasiran01.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=www.aparat.com&sid=39b301abbc615e74#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
