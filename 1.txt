@@ -1,17 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-trojan://q5ewoimo-318f-wc8p-dk0n-w35rjanaa1mu@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@82.22.2.137:443?type=xhttp&security=reality&path=/api/v2/7d94497a&sni=fr2.green-tg.com&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&sid=0bf13fb706784403#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40RONINVPN1
-
-vless://d97fa448-3c3c-4da5-b9e5-8f62f35f68a0@104.253.134.201:8880?encryption=none&security=reality&sni=www.speedtest.net&fp=firefox&pbk=JJ4PdzAFgeGhAC86np9VY1XzuyfDveJO4l3Ioic7plg&sid=28d73c90&spx=%2Fa450d768ff5dca9&type=tcp&headerType=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?security=none&type=tcp&packetEncoding=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-vless://dac0e736-5c69-4b7c-8b1d-27cbbc3bd948@45.95.232.233:8446?encryption=none&fp=firefox&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40filembad
-
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJcdWQ4M2NcdWRmMTAgVENQLU5vbmUgfCBAZmlsZW1iYWQiLCJzY3kiOiJhdXRvIiwic25pIjoiY29tbXVuaXR5LmZhc3RseS5zdGVhbXN0YXRpYy5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU=@23.230.52.119:42878#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 trojan://DEVV-ACON@pme.acon-script.store:443?path=%2Facon-trojan-ws&security=tls&insecure=0&host=pme.acon-script.store&type=ws&allowInsecure=0&sni=pme.acon-script.store#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
@@ -99,4 +87,16 @@ vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?mode=gun&securit
 vless://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@31.76.45.163:443?security=reality&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&fp=firefox&type=tcp&sni=dl-cdn.alpinelinux.org#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@132.243.242.219:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://842c2ef4-acf9-4145-99b7-07d4400574e5@194.29.79.70:58097?security=reality&encryption=none&pbk=IoEHL5JnQnTNhuNmek2o10De121S1Ss5KSHYWVWC3BM&headerType=none&fp=chrome&spx=%2F81960fbd1937b45&type=tcp&flow=xtls-rprx-vision&sni=googlecommerce.com&sid=67#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#%F0%9F%8C%90%20WS-None%20%7C%20%40filembad
+
+vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjowLCJob3N0IjoiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJcdWQ4M2NcdWRmMTAgVENQLU5vbmUgfCBAb3JhbmdlX3ZwbnMiLCJzbmkiOiJkb3duLWNkbi5kaW5ndGFsay5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+vless://989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf@www.gov.se:8080?sni=www.gov.se&type=ws&host=sdf23g-billowing-moon-348e.mzm468gc.workers.dev&path=/#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+trojan://jcTG9WSWMJAmR4rv10xpww@199.232.78.159:443?type=ws&security=tls&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&host=copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.&sni=cdn.akamai.steamstatic.com&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
