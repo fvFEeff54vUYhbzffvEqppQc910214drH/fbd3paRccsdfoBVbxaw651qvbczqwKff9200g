@@ -1,5 +1,11 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+vless://9047219a-470f-4a3f-b319-1178ae1a3c87@floral-grass-aa1e.dianawpewpek1.workers.dev:2053?type=ws&security=tls&fp=chrome&host=floral-grass-aa1e.dianawpewpek1.workers.dev#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://2e87dd5b-ca5b-4d8b-9bf0-0ed9dfa43da2@104.18.83.84:8443?fp=firefox&host=worker3.hiyere5918.workers.dev&security=tls&sni=worker3.hiyere5918.workers.dev&type=ws#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?flow=xtls-rprx-vision&fp=safari&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&security=reality&sni=aws.amazon.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
 vless://d21d1bf2-206a-41c6-a40c-49bdd1f6f3be@172.66.157.141:2083?security=tls&type=ws&path=%2Fc216a10ece89acba%3Fed%3D2560&host=net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev&fp=chrome#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
 vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?alpn=networld_vpn-channel&flow=xtls-rprx-vision&fp=chrome&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&security=reality&sni=aws.amazon.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
@@ -93,10 +99,4 @@ vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&
 vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40ConfigV2rayNG
 
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiXHVkODNjXHVkZjEwIFRDUC1Ob25lIHwgQENvbmZpZ1YycmF5TkciLCJzY3kiOiJhdXRvIiwic25pIjoiMzguMTEwLjEuMjQ2IiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
-
-vless://870484fa-adfd-44a0-a61e-06480bff3080@adminlj.technologybest.ir:443?security=reality&encryption=mlkem768x25519plus.native.0rtt.yaJeKwiNwX1tZM199xBKt9nOS9pLf6Pg__facPJ071g&pbk=0JmZrp-TP0Xoqa90Ht8gmxnKEHrkl9CzU_Ds9f9hjS4&headerType=none&fp=chrome&spx=%2Fc55a20e1aeba191&type=tcp&sni=www.sony.ee&sid=b41f#%F0%9F%87%BA%F0%9F%87%B8%20TCP-Reality%20%7C%20%40ConfigV2rayNG
-
-vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40ConfigV2rayNG
-
-vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFRDUC1Ob25lIHwgQENvbmZpZ1YycmF5TkciLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 
