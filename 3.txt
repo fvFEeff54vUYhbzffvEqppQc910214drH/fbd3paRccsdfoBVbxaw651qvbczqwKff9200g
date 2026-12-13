@@ -6290,3 +6290,9 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?secu
 
 hy2://0d4fee0a-feb3-47c9-96d8-b44cd0d0969d:0d4fee0a-feb3-47c9-96d8-b44cd0d0969d@93.119.195.207:443/?insecure=1&sni=nl.minon.pro#%F0%9F%8C%90%20Hysteria-TLS%20%7C%20%40RONINVPN1
 
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#%F0%9F%8C%90%20GRPC-TLS%20%7C%20%40filembad
+
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.228.71:62145?&security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://dd2525ab-e5b7-58c4-a9b4-511100000001@cloudflare.dev:443?security=tls&type=ws&path=%2Fsync&host=xtdp.akaram-5624-cba.workers.dev&packetEncoding=xudp&sni=xtdp.akaram-5624-cba.workers.dev&fp=chrome#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
