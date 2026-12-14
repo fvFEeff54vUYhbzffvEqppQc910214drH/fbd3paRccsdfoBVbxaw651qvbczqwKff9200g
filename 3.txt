@@ -5238,3 +5238,7 @@ vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encr
 
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=firefox&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40chillguy_vpn
 
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&sni=kuruish.org#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+trojan://3a2c0c6c-9ee5-c05f-c951-fcd73831983e@138.2.115.240:443?security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
