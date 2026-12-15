@@ -5144,3 +5144,5 @@ vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@node-de.usel.pro:8443?encryption=no
 
 vless://9971fc8b-7d1f-4925-975d-c9a2c52de040@sn29c2.little-forest.uk:443?encryption=none&type=xhttp&security=tls&sni=sn29c2.little-forest.uk&fp=firefox&alpn=h2%2Chttp/1.1&path=/api/v1/sync&host=sn29c2.little-forest.uk&mode=packet-up&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22/api/v1/sync%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22uplinkDataKey%22%3A%22X-Data%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxEachPostBytes%22%3A%229000-12000%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMaxConcurrentPosts%22%3A1%2C%22scMinPostsIntervalMs%22%3A10%7D#%F0%9F%87%B7%F0%9F%87%BA%20XHTTP-TLS%20%7C%20%40LonUp_M
 
+vless://1417c21b-00f4-4fa3-93f6-dc519b7179bc@45.137.203.227:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fajube.hagrid-connected.com#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40vpnsal
+
