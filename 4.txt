@@ -16,3 +16,7 @@ trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debia
 
 vless://88bd71c3-78ec-41a4-b250-f8b8e6fe7071@144.31.172.12:24443?type=tcp&security=reality&sni=cdn.onecloudstream.com&fp=chrome&flow=xtls-rprx-vision&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&sid=630ef6ed156efe69#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
 
+vless://fc82d812-90a7-ecf8-b623-c0519aab63db@inch.crossnet.ir:443?path=%2Flogin&security=tls&alpn=http%2F1.1&encryption=mlkem768x25519plus.native.0rtt.9qMhM75uBymVsaqkuASsOiemtTKtGmgJOhIwmI7vpHU&insecure=0&host=djweh9i8ltdsj.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=djweh9i8ltdsj.cloudfront.net#%F0%9F%87%A9%F0%9F%87%AA%20WS-TLS%20%7C%20%40LonUp_M
+
+vless://fc82d812-90a7-ecf8-b623-c0519aab63db@188.114.97.3:443?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=momi.clinickazadi.ir&fp=chrome&type=ws&allowInsecure=0&sni=momi.clinickazadi.ir#%F0%9F%87%A8%F0%9F%87%A6%20WS-TLS%20%7C%20%40LonUp_M
+
