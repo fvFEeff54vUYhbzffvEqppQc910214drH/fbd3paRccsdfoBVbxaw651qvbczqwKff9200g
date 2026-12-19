@@ -5608,3 +5608,15 @@ vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?security=reality&t
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.52:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
+vless://609d0ec2-8a51-43b4-aef3-c6a7ed7be273@static.231.249.109.65.clients.your-server.de:443?mode=auto&path=%2Fgxh&security=tls&alpn=h2&encryption=none&insecure=0&host=dediextern.your-server.de&fp=chrome&type=xhttp&allowInsecure=0&sni=static.231.249.109.65.clients.your-server.de#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
+
+vmess://eyJhZGQiOiIxNzIuNjcuMTYxLjE0NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
+
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsImFkZCI6ImNvbWljLWJhc2VzLWFudGlxdWUtc2l4LnRyeWNsb3VkZmxhcmUuY29tIiwicG9ydCI6IjQ0MyIsImlkIjoiNDMwYTc4NWItNWVhZi00MmE4LTgzYzAtN2YwOGFhNDI2MzlhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6ImNvbWljLWJhc2VzLWFudGlxdWUtc2l4LnRyeWNsb3VkZmxhcmUuY29tIiwicGF0aCI6Ii80MzBhNzg1Yi01ZWFmLTQyYTgtODNjMC03ZjA4YWE0MjYzOWEtdm0iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJjb21pYy1iYXNlcy1hbnRpcXVlLXNpeC50cnljbG91ZGZsYXJlLmNvbSJ9
+
+vless://bf5263dc-6870-424c-800b-8ff303074b09@145.225.74.146:8080?encryption=none&type=tcp&security=reality&sni=tgju.org&pbk=dgBGq4NyDGdasADRyHlm12PX7l4rxXw0ujFCkygIiSM&sid=ffffffffffffffff&fp=firefox#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40SimChin_ir
+
+vmess://eyJhZGQiOiIxMDcuMTcyLjE4LjEzMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIyY2VkZGM2OS0wZjFhLTQ0YjItYjdiMy1mZDY2NzRjM2ZjNTkiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLzN4IiwicGNzIjoiIiwicG9ydCI6IjUyMDgwIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggVENQLU5vbmUgfCBATG9uVXBfTSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIiwidmNuIjoiIn0=
+
