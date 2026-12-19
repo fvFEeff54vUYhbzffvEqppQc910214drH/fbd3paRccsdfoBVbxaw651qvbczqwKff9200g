@@ -12,3 +12,17 @@ vmess://eyJhZGQiOiIxNzIuNjcuODQuMTc0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.179:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40NormanConfig
 
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.233.25:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%AD%20TCP-Reality%20%7C%20%40v2nodes
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.160:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20TCP-Reality%20%7C%20%40v2nodes
+
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.104:443?path=%2Ftyxyws%23telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI&security=tls&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%7D%7D%5D%7D&insecure=0&host=jp3.yohototo.top&fp=unsafe&type=ws&allowInsecure=0&sni=jp3.yohototo.top#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?flow=xtls-rprx-vision&fp=firefox&host=gateway.icloud.com&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://f57b6591-e18b-452f-abd1-deb9ca34df9f@176.120.18.39:8080?security=&encryption=mlkem768x25519plus.native.0rtt.6fYJZHIqAdNT1w7qG_YZDgHNDl_HIb1kkxKcafrrEy4&headerType=&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.27:19999#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40LonUp_M
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.102.31.114:19999#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40LonUp_M
+
