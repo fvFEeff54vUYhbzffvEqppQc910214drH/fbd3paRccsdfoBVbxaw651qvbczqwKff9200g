@@ -6606,3 +6606,9 @@ vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?encryption=
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.140.247:19999#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40DeamNet_proxy
 
+vless://005b52c5-a12c-4a06-88d4-6413156a73ae@mf-panel-etke3.mf-c709uy.workers.dev:443?encryption=none&security=tls&sni=mf-panel-etke3.mf-c709uy.workers.dev&fp=chrome&type=ws&host=mf-panel-etke3.mf-c709uy.workers.dev&path=%2Fapi%2Fv1%2Fstream%2Fde%2Fv%2F005b52c5-a12c-4a06-88d4-6413156a73ae#%F0%9F%87%BA%F0%9F%87%B8%20WS-TLS%20%7C%20%40LonUp_M
+
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFdTLVRMUyB8IEBMb25VcF9NIiwiYWRkIjoibWYtcGFuZWwtZXRrZTMubWYtYzcwOXV5LndvcmtlcnMuZGV2IiwicG9ydCI6IjQ0MyIsImlkIjoiMDA1YjUyYzUtYTEyYy00YTA2LTg4ZDQtNjQxMzE1NmE3M2FlIiwiYWlkIjoiMCIsInNjeSI6ImFlcy0xMjgtZ2NtIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJtZi1wYW5lbC1ldGtlMy5tZi1jNzA5dXkud29ya2Vycy5kZXYiLCJwYXRoIjoiL2FwaS92MS9zdHJlYW0vZGUvbS8wMDViNTJjNS1hMTJjLTRhMDYtODhkNC02NDEzMTU2YTczYWUiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJtZi1wYW5lbC1ldGtlMy5tZi1jNzA5dXkud29ya2Vycy5kZXYiLCJmcCI6ImNocm9tZSIsImFscG4iOiIifQ==
+
+trojan://005b52c5-a12c-4a06-88d4-6413156a73ae@mf-panel-etke3.mf-c709uy.workers.dev:443?security=tls&sni=mf-panel-etke3.mf-c709uy.workers.dev&fp=chrome&type=ws&host=mf-panel-etke3.mf-c709uy.workers.dev&path=%2Fapi%2Fv1%2Fstream%2Fde%2Ft%2F005b52c5-a12c-4a06-88d4-6413156a73ae#%F0%9F%87%BA%F0%9F%87%B8%20WS-TLS%20%7C%20%40LonUp_M
+
