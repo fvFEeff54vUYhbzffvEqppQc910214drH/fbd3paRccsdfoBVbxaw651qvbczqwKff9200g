@@ -10,3 +10,11 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.34:52014?flow=xtls-rprx
 
 vless://9c999b98-0b75-4af4-8324-249946a8fd38@de.vizonet.packetfastx.ir:19447?path=%2Fdews&security=tls&alpn=http%2F1.1&encryption=none&host=de.vizonet.packetfastx.ir&fp=chrome&type=ws&sni=de.vizonet.packetfastx.ir#%F0%9F%8C%90%20WS-TLS%20%7C%20%40vasl_bashim
 
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.25:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.43:52014?type=tcp&security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.178:52014?type=tcp&security=reality&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.25:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
