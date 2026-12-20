@@ -1,7 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.170.158.93:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20TCP-None%20%7C%20%40VlessConfig
-
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.170.158.93:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20TCP-None%20%7C%20%40PrivateVPNs
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.27:19999#%F0%9F%87%A9%F0%9F%87%AA%20TCP-None%20%7C%20%40v2nodes
@@ -99,4 +97,6 @@ vless://ac070cea-12f5-418b-8f13-c373835f83f0@rsvnor.oi6nyeiv51.h1cloud.lol:443?m
 vless://366ef429-ac3f-4131-83ae-48616df5a281@cdn24.sharfvpn.top:443?mode=packet-up&path=%2Fapi%2Fv4%2Fmedia%2Fsession%2Fpoll&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xmux%22%3A%2B%7B%22cMaxReuseTimes%22%3A%2B%22128-256%22%2C%2B%22maxConcurrency%22%3A%2B%228-16%22%2C%2B%22hKeepAlivePeriod%22%3A%2B30%2C%2B%22hMaxRequestTimes%22%3A%2B%22600-1000%22%2C%2B%22hMaxReusableSecs%22%3A%2B%221800-3600%22%7D%2C%2B%22seqKey%22%3A%2B%22offset%22%2C%2B%22headers%22%3A%2B%7B%22Accept%22%3A%2B%22application%2Fvnd.api%2Bjson%2C%2Bapplication%2Fjson%2C%2Btext%2Fplain%2C%2B*%2F*%22%2C%2B%22Pragma%22%3A%2B%22no-cache%22%2C%2B%22Cache-Control%22%3A%2B%22no-cache%22%2C%2B%22Accept-Language%22%3A%2B%22ru-RU%2Cru%3Bq%3D0.9%2Cen-US%3Bq%3D0.8%2Cen%3Bq%3D0.7%22%7D%2C%2B%22xPaddingKey%22%3A%2B%22q%22%2C%2B%22seqPlacement%22%3A%2B%22query%22%2C%2B%22sessionIDKey%22%3A%2B%22media_sid%22%2C%2B%22uplinkDataKey%22%3A%2B%22X-Playback-Token%22%2C%2B%22xPaddingBytes%22%3A%2B%2248-320%22%2C%2B%22xPaddingMethod%22%3A%2B%22tokenish%22%2C%2B%22uplinkHTTPMethod%22%3A%2B%22GET%22%2C%2B%22xPaddingObfsMode%22%3A%2Btrue%2C%2B%22xPaddingPlacement%22%3A%2B%22query%22%2C%2B%22scMaxBufferedPosts%22%3A%2B64%2C%2B%22scMaxEachPostBytes%22%3A%2B%221536-6144%22%2C%2B%22sessionIDPlacement%22%3A%2B%22path%22%2C%2B%22uplinkDataPlacement%22%3A%2B%22header%22%2C%2B%22scMinPostsIntervalMs%22%3A%2B%2210-30%22%2C%2B%22serverMaxHeaderBytes%22%3A%2B32768%7D&insecure=0&host=cdn24.sharfvpn.top&fp=qq&type=xhttp&sni=cdn24.sharfvpn.top#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.70:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40daily_configs
 
