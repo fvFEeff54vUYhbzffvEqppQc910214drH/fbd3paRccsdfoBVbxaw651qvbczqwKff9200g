@@ -1,5 +1,15 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+vless://a11fcb74-7ad3-5f29-acb0-d8d86e927572@79.108.166.145:443?security=reality&encryption=none&pbk=4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=09eec59cd6cf3fd1#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://18cf8db1-9f86-43f7-baa0-382efb7f2dfa@38.107.232.36:80?&security=false&fp=chrome&type=ws&headerType=none&path=%2Fvless%2F#%F0%9F%8C%90%20WS-None%20%7C%20%40filembad
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.7:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.34:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://9c999b98-0b75-4af4-8324-249946a8fd38@de.vizonet.packetfastx.ir:19447?path=%2Fdews&security=tls&alpn=http%2F1.1&encryption=none&host=de.vizonet.packetfastx.ir&fp=chrome&type=ws&sni=de.vizonet.packetfastx.ir#%F0%9F%8C%90%20WS-TLS%20%7C%20%40vasl_bashim
+
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 vless://77a55034-500a-45ce-8bd5-a38a2a911e95@185.19.33.103:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=YKysFa7BFJGyeTfXAjgqNPVpI1dLYiCny1_NTL2_SCQ&security=reality&sid=8edee421f3&sni=yt.be&spx=%2Ff70f5773377e249&support-x25519mlkem768=true&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
@@ -89,14 +99,4 @@ trojan://mitivpn@188.114.97.6:443?sni=cdn.de.linko1.ir&peer=cdn.de.linko1.ir&sec
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?sni=t29.emnode.top&peer=t29.emnode.top&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
 
 trojan://humanity@172.64.152.23:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://bbaxmboj-o8mb-h1iu-8meu-0hs6gndmuc05@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://0oapoio9-xsv1-hdsl-kxj5-c85kx1kkuc9z@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://4tz0zgqo-i2xl-xahe-odif-5tox7rwl9qmt@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.99:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40RONINVPN1
-
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@95.179.140.212:443?fp=chrome&host=cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev&path=%2F&security=tls&sni=cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev&type=ws#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
