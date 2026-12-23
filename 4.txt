@@ -24,3 +24,9 @@ vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@51.255.37.164:443?security=reality&
 
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#%F0%9F%87%A8%F0%9F%87%A6%20WS-TLS%20%7C%20%40LonUp_M
 
+trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%A6%F0%9F%87%BA%20TCP-TLS%20%7C%20%40v2nodes
+
+vless://92a188aa-2e86-4557-bd30-b2079a70f824@r4rer3.iddns.ir:2087?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=r4rer3.iddns.ir#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@dl.code-academy.ir:443?path=%2F%3Fed%3D2048&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=dl.code-academy.ir&fp=edge&type=ws&allowInsecure=0&sni=dl.code-academy.ir#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
