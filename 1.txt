@@ -1,5 +1,17 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+trojan://sl1hg1zr-izqo-oud7-r16t-jtszb560yicr@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://9wl28vce-9rej-9bqi-1lg7-hbizuloevyj3@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+trojan://dt1ju0qz-34tp-ume9-6v8b-0hrmi82o68ef@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
+vless://dc413f44-7dce-4cc4-b2c7-878ef70ce464@46.8.125.64:443?type=tcp&security=reality&sni=dubai-cdn-keno.keno.su&fp=firefox&flow=xtls-rprx-vision&pbk=9MgNwdrftjPf18DG8qYo6iHJw7IG7uSnULScDQ0WDy4&sid=0123456789abcdef#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+
+vless://5370cb8c-4d43-4544-b162-f6975fd406b5@de2.x8lab.org:443?type=tcp&security=reality&sni=static.yandex.net&fp=firefox&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+
+trojan://humanity@127.0.0.1:40443?sni=www.creationlong.org&peer=www.creationlong.org&security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9%20TCP-None%20%7C%20%40v2rayNG_Matsuri
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#%F0%9F%87%B8%F0%9F%87%AC%20TCP-None%20%7C%20%40v2rayNG_Matsuri
@@ -87,16 +99,4 @@ vmess://eyJhZGQiOiI1Ljc4LjYzLjQ1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YjQyMDNkNS00
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFRDUC1Ob25lIHwgQGZpbGVtYmFkIiwiYWRkIjoiMTY4LjExOS4xMDcuMTYyIiwicG9ydCI6MzE0ODQsImlkIjoiOTQzOTYxYjgtNGUyNy00YmRmLWEwNDgtYzJmNzI0ZjU0MmZiIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIn0=
 
 vmess://eyJhZGQiOiIxNTQuODUuMS4xMjgiLCJhaWQiOjY0LCJob3N0IjoiIiwiaWQiOiI0MTgwNDhhZi1hMjkzLTRiOTktOWIwYy05OGNhMzU4MGRkMjQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvcGF0aC8xNjg0NTgwNzUyMjEzIiwicG9ydCI6NDQzLCJwcyI6Ilx1ZDgzY1x1ZGYxMCBXUy1UTFMgfCBAZmlsZW1iYWQiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9
-
-vless://9955847f-fa71-4179-8123-1a30c275f51a@162.159.128.248:8443?security=tls&fp=chrome&packet-encoding=xudp&alpn=http/1.1&sni=uk.safebridge.ir&type=ws&headerType=none&host=uk.safebridge.ir&path=/#%F0%9F%8C%90%20WS-TLS%20%7C%20%40orange_vpns
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsImFkZCI6ImJ6cUhlZlJ0dnBReWlVUWIudi4zZG5zLnZpcCIsInBvcnQiOiI0NDMiLCJpZCI6IjdhZGQ2Yzg3ODZjYjQxMmFiM2FiZDdlMGZiMjc2ZjA5IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJienFIZWZSdHZwUXlpVVFiLnYuM2Rucy52aXAiLCJwYXRoIjoiL3dzLXZtZXNzIiwiaG9zdCI6ImJ6cUhlZlJ0dnBReWlVUWIudi4zZG5zLnZpcCJ9
-
-vless://827396b7-5bc0-53ed-9a7f-7c7c099ca562@ir.persion.shop:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ir.persion.shop&fp=chrome&pbk=RtwYsUguNj-_QohsPZtCObepVHlO_e0bsWkWt4tus1Q&sid=2c98862f&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-ss://2022-blake3-chacha20-poly1305:4Ry81nxMs5VDJf4Fj8dMDUtQDJC4sttZ%2F2LFdm2x0dU=@52.208.143.165:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-vmess://eyJhZGQiOiIxODUuMTY0LjE3NS4xNTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IklUIFx1ZDgzY1x1ZGRlZVx1ZDgzY1x1ZGRmOSB8IEBSYXlkaWthbHggfCAzMzU0NDkiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiXHVkODNjXHVkZjEwIFRDUC1UTFMgfCBAZmlsZW1iYWQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-
-vmess://eyJhZGQiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiYWlkIjowLCJob3N0Ijoidmxlc3NlLmZzb253b24udGVjaCIsImlkIjoiMTEwMGI2MzItZDgyZi00NDI3LWFlNmItNjA4Y2JlYjQ4ZDQ2IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzIiwicG9ydCI6NDQzLCJwcyI6Ilx1ZDgzY1x1ZGYxMCBXUy1UTFMgfCBAZmlsZW1iYWQiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 
