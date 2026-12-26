@@ -1,13 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40V2rayBaaz
-
-vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40V2rayBaaz
-
-vless://9024db5b-863d-4996-bac2-012a09b22239@144.202.53.112:443?security=reality&encryption=none&pbk=jPDcOjDQkUpXq_iA9KfHkmgYiyDd4N36JJB2UjPDHzI&headerType=none&fp=chrome&spx=%2F21f1f672f2c9590&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=5d44fbe8#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?encryption=none&type=ws&security=tls&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&sni=aws32-6220.ir-learn.com&alpn=http%2F1.1&fp=chrome#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
-
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.171:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
@@ -25,6 +17,8 @@ vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&e
 vless://a154bc5a-9d52-4dc1-8df3-791913b13130@Germany.traffic-tak.ir:433?security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdn.traffic-tak.ir&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.169.139:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
+
+vless://9024db5b-863d-4996-bac2-012a09b22239@144.202.53.112:443?security=reality&encryption=none&pbk=jPDcOjDQkUpXq_iA9KfHkmgYiyDd4N36JJB2UjPDHzI&headerType=none&fp=chrome&spx=%2F21f1f672f2c9590&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=5d44fbe8#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#%F0%9F%8C%90%20TCP-None%20%7C%20%40FarazV2ray
 
@@ -141,6 +135,8 @@ ss://2022-blake3-chacha20-poly1305:rHj7jjvR9W20WRbKwzi2Bv0mk7yk2Dsj07lmCUIGM6M%3
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@48.103.230.79:443?sni=6d0d3ct.se5.h1clayd.shop&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&type=tcp&sid=5d790b096b251cd7&encryption=none&headerType=none#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvless%2F&encryption=none&type=ws&security=none#%F0%9F%8C%90%20WS-None%20%7C%20%40filembad
+
+vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&type=tcp&sni=www.asus.com&encryption=none&sid=158e0d07275f5969&flow=xtls-rprx-vision&fp=firefox&headerType=none&security=reality#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBWVM2SzJMUExwR1ladENqdUExeFNjdWxuczJwVHR5Sg%3D%3D@L1.abol.ahbpanel.ir:1080#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
@@ -895,6 +891,8 @@ vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@138.124.184.223:443?encryption=none
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@67.219.151.14:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://004f2313-d484-48f6-9434-f8191d34a5bd@45.15.155.221:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40anty_filter
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40anty_filter
 
@@ -4323,6 +4321,8 @@ vless://62dbb58e-debd-4204-a775-be07cd7d97a1@apex.nexulio.ir:52366?security=real
 vless://62dbb58e-debd-4204-a775-be07cd7d97a1@apex.nexulio.ir:12747?security=reality&encryption=mlkem768x25519plus.native.0rtt.Muy04OaZw42Le3A3EQYwehc1NDEvQy72hSNFrltGM1E&pbk=wtjI9tYUuQxxkbUVIehfFG48HAyV-Yfi052tr9VDTVg&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=918d4fedaacee634#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws77-6ead.ir-learn.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=aws32-6220.ir-learn.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
 trojan://SvCfTrojanbcdd0a945ddc@172.64.80.1:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
