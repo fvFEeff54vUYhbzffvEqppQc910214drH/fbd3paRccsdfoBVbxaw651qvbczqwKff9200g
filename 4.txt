@@ -1,11 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@67.220.95.130:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJnb29nbGUud2hhdHNhcHAuc25hcHAudG9yb2IuYmFzYWxhbS5mb3J0cmVzc2hvc3QuaXIuIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwY3MiOiAiIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAidmNuIjogIiIsICJwcyI6IFvwn4ep8J+Hql10Lm1lL0NvbmZpZ3NIdWIiLCAiYWRkIjogIjE0NS4yMzkuNTUuMjEwIiwgInBvcnQiOiA4MCwgImlkIjogIjkzMTVkNWNkLTU2ZmQtNDBjOS04M2M4LWQ1YTI2YWFkZWQ4ZiJ9#None%20TCP-None%20%7C%20%40filembad
-
-vless://0381455c-bfd2-44f0-8537-127e168a04a1@82.41.188.158:443?security=reality&encryption=none&pbk=lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU&headerType=none&fp=firefox&type=tcp&sni=f3b21at.de23.hopnode.icu&sid=08485ad122fafbd5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.181:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.152:19999#%F0%9F%87%A8%F0%9F%87%AD%20TCP-None%20%7C%20%40LonUp_M
@@ -19,4 +13,38 @@ vless://7105fc6b-928b-4526-936b-1ee8eb154796@aws28-0cb6.ir-learn.com:443?securit
 vmess://eyJhZGQiOiJzZXIyLnBsYXNtb29uLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjYzOTJiNzE1LWNhOTMtNDQzYy1hMTliLTg2ODJlNzlkZDlkNiIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMjA2MCIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFRDUC1Ob25lIHwgQExvblVwX00iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.50.214.2:19999#%F0%9F%87%A8%F0%9F%87%AD%20TCP-None%20%7C%20%40LonUp_M
+
+vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@api.ferrin.uk:443?mode=stream-one&path=%2Fuk&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&sni=a7eb55b9.ferrin.uk#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40V2ray_official
+
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&host=piracy-android.video-streams.org&fp=chrome&type=ws&sni=piracy-android.video-streams.org#%F0%9F%8C%90%20WS-TLS%20%7C%20%40V2ray_official
+
+vless://97ff65fa-ce80-42ed-b546-1514829c4ce1@www.ateabreak.com:443?path=%2F30262%2Fapi&security=tls&encryption=mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg&host=ded1.ircdn.lat&fp=chrome&type=httpupgrade&sni=ded1.ircdn.lat#%F0%9F%8C%90%20HTTPUpgrade-TLS%20%7C%20%40V2ray_official
+
+vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@api.ferrin.uk:443?mode=auto&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&sni=a7eb55b9.ferrin.uk#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40V2ray_official
+
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#%F0%9F%8C%90%20WS-TLS%20%7C%20%40V2ray_official
+
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=v5p.sabermusic.ir#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40V2ray_official
+
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG%3Fed%3D2560&security=tls&encryption=none&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#%F0%9F%8C%90%20WS-TLS%20%7C%20%40V2ray_official
+
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#%F0%9F%8C%90%20WS-TLS%20%7C%20%40V2ray_official
+
+vless://109bf263-84ae-4383-a535-9aa3afc41fea@94.249.176.76:443?security=tls&encryption=none&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=app.mediaraya.net#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40V2ray_official
+
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?security=tls&alpn=h2&encryption=none&type=xhttp&sni=bc28780a.ferrin.uk#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40V2ray_official
+
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&host=site.check-looks.space&fp=chrome&type=ws&sni=site.check-looks.space#%F0%9F%8C%90%20WS-TLS%20%7C%20%40V2ray_official
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@****152.53.1.57:8388#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vmess://eyJhZGQiOiIxMDQuMjUuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOjg0NDMsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+
+vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&fp=ios&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&mode=auto#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40filembad
+
+vless://7122b26b-d44f-4013-84c7-be94e324dea7@15.224.250.59:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dt3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws96-2b5b.ir-learn.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=aws23-5f99.ir-learn.com&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
