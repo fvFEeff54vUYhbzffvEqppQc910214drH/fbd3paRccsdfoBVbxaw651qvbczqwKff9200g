@@ -1,13 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.32:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lumetri.embercascade.org#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@202.59.10.102:989#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-vless://54a84681-99f5-4cff-b42a-832746b0877d@172.67.74.177:443?encryption=none&type=ws&host=xx.jimobenpao.com&path=%2F&security=tls&fp=chrome&sni=xx.jimobenpao.com&alpn=http%2F1.1#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
-
-vless://397bdc3b-9204-48d7-9003-5360864eecff@distant.sugarcanecoffee.top:10654?security=reality&encryption=none&pbk=S-g0oP36DShii1uPOnZDSEhp_wQghX6h68PgMivOmD4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.icloud.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40SimChin_ir
-
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.128.117.185:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40vpnsal
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.2:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40vpnsal
@@ -301,6 +293,8 @@ vless://09465ee2-514f-415d-a6cb-0376b9929ab8@80.174.7.16:2092?encryption=none&ty
 vless://09465ee2-514f-415d-a6cb-0376b9929ab8@80.174.7.16:2094?encryption=none&type=tcp&security=reality&headerType=none&sni=www.apple.com&fp=chrome&pbk=jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs&sid=55986a94e2228791&flow=xtls-rprx-vision#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://9825355a-0ede-4a70-a85d-fbede272ff38@13.143.192.184:4443?encryption=none&type=xhttp&security=reality&path=%2Fapi%2Fv3%2Ftelemetry%2Fbatch&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%223-8%22%2C%22maxConcurrency%22%3A%228-24%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%222400-4200%22%7D%2C%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1200000%2C%22scMinPostsIntervalMs%22%3A%2275-140%22%7D&sni=field-jy3ei.lockhit.tech&fp=firefox&pbk=vIAy8Zcx2aNzDm-cShaLzZco252E4qrvkWGvfcP83EE&sid=cf8f2e46#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40filembad
+
+vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@135.126.88.32:443?encryption=none&type=tcp&security=reality&headerType=none&sni=lumetri.embercascade.org&fp=firefox&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&flow=xtls-rprx-vision#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://0e5cab6e-89c0-4af0-826c-14cac788b498@31.77.201.181:443?encryption=none&type=tcp&security=reality&headerType=none&sni=ita-aken.bumbashop.shop&fp=firefox&pbk=jJf8gHegAYeGZ6FbEemfkspZ8LsDNSzyjq7ktpmkcn8&sid=c6473107971cf41a&flow=xtls-rprx-vision#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
@@ -1375,6 +1369,8 @@ vless://9825355a-0ede-4a70-a85d-fbede272ff38@150.241.72.195:4443?mode=auto&path=
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#%F0%9F%8C%90%20WS-TLS%20%7C%20%40ConfigV2rayNG
 
 vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2089?mode=gun&security=reality&encryption=none&pbk=zCKfJl1f7FdQaBjyMRqLC8pIFY1UgWzfCg2GKJucCk8&fp=firefox&type=grpc&serviceName=cas-gb&sni=archive.copperfield-notes.uk&sid=48903a46#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40ConfigV2rayNG
+
+vless://397bdc3b-9204-48d7-9003-5360864eecff@distant.sugarcanecoffee.top:10654?security=reality&encryption=none&pbk=S-g0oP36DShii1uPOnZDSEhp_wQghX6h68PgMivOmD4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.icloud.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40ConfigV2rayNG
 
 trojan://humanity@104.18.35.86:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#%F0%9F%8C%90%20WS-TLS%20%7C%20%40ConfigV2rayNG
 
