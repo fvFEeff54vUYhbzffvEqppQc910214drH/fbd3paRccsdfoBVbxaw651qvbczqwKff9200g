@@ -1,9 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://d812bb31-0b21-4fb8-8c61-4034f6f42a74@104.17.74.134:443?security=tls&sni=s2.subs.ccwu.cc&type=ws&path=/%3Fed%3D2048fp%3Dchrome&host=s2.subs.ccwu.cc#%F0%9F%87%BA%F0%9F%87%B8%20WS-TLS%20%7C%20%40LonUp_M
-
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@84.21.189.167:8443?security=tls&sni=de3.relaysurf.icu&type=xhttp&fp=chrome&alpn=h2%2Chttp/1.1&path=/connect#%F0%9F%87%A9%F0%9F%87%AA%20XHTTP-TLS%20%7C%20%40LonUp_M
-
 vless://02f02e8c-8c99-4339-af2e-5cf381cc1a9a@trust.honeycdn.org:2096?encryption=none&security=tls&sni=cf-nl.honeyweb.net&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20WS-TLS%20%7C%20%40LonUp_M
 
 vless://02f02e8c-8c99-4339-af2e-5cf381cc1a9a@trust.honeycdn.org:2096?encryption=none&security=tls&sni=cf-de.honeyweb.net&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20WS-TLS%20%7C%20%40LonUp_M
@@ -39,6 +35,14 @@ vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@195.211.96.208:443?security=reality&encryption=none&pbk=LsbkcJqc1hp5C-k5oaXjKFpE2_OmtbJOOvgpsq8gSH4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usa6.alpaca-community.com#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?security=reality&sni=www.cloudflare.com&type=raw&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc#%F0%9F%87%BA%F0%9F%87%B8%20TCP-Reality%20%7C%20%40LonUp_M
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dHltN2t1ZnZzY2RwMHV5@185.230.137.193:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dHltN2t1ZnZzY2RwMHV5@185.230.137.193:8443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dHltN2t1ZnZzY2RwMHV5@[2a13:7c00:4:8:f816:3eff:fef8:f15c]:9000#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
+vless://1bcc3093-5dc5-45a1-becc-4bf133cb1267@104.21.46.87:443?path=%2FLunex&security=tls&alpn=h3&encryption=none&insecure=0&host=lunex.zonexbest.xyz&fp=chrome&type=ws&allowInsecure=0&sni=lunex.zonexbest.xyz#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
 vless://3ddbe5b3-807c-4da2-ad07-8d69e4314c99@104.17.72.206:2096?encryption=none&security=tls&sni=fc-fa6c26.arvnovin.cv&fp=chrome&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=ws&host=fc-fa6c26.arvnovin.cv&path=%2Fassets%2Fv2%2Fsync%3Fed%3D2048#%F0%9F%87%BA%F0%9F%87%B8%20WS-TLS%20%7C%20%40LonUp_M
 
@@ -95,8 +99,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.134.82.243:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.212.134:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@57.128.184.79:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
