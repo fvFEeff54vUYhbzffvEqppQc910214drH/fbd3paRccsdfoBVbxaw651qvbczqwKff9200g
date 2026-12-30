@@ -1,19 +1,5 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.62.100:22223?encryption=none&security=none&type=tcp#%F0%9F%8C%90%20TCP-None%20%7C%20%40DirectVPN
-
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.62.100:22224?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40VlessConfig
-
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.62.100:22222?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40PrivateVPNs
-
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.136.107:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#%F0%9F%8C%90%20WS-TLS%20%7C%20%40chillguy_vpn
-
-vless://4b0f681b-16c7-449e-a9f3-e2fda6690633@162.208.127.102:443?security=reality&encryption=none&pbk=7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=f8f4b284#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.64.138.241:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.87:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
-
 vmess://eyJhZGQiOiIxOTMuMTA4LjExNy41NCIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6ImFpZHJpdmVyY2F0Lm9yZyIsImlkIjoiMDNmY2M2MTgtYjkzZC02Nzk2LTZhZWQtOGEzOGM5NzVkNTgxIiwibmFtZSI6Ilx1ZDgzY1x1ZGRlOVx1ZDgzY1x1ZGRlYSBERSAxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwb3J0Ijo0NDMsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBmaWxlbWJhZCIsInNjeSI6ImF1dG8iLCJzbmkiOm51bGwsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9
 
 vless://b538377e-c372-414d-bd02-becfed21852f@104.26.13.54:443?type=ws&security=tls&sni=shazam.wbciran.com&fp=chrome&host=shazam.wbciran.com&path=%2FusiHjIz#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
@@ -103,6 +89,10 @@ vless://501dd094-eb7e-4c52-9457-04333cc04744@host.taghvimtime.ir:8443?mode=auto&
 vmess://eyJhZGQiOiIxODguNDAuMjAuMTU0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUyNjVlZmM0LTkwMDAtNDE2Ny05NjQxLTE1MWJmMzg3NmYyZCIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJcdWQ4M2NcdWRmMTAgVENQLU5vbmUgfCBAbWVsaXByb3h5eSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
 
 vless://b6728c51-d783-4d25-9590-435bd6c50e1d@45.91.52.139:443?security=reality&encryption=none&pbk=WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ru1-selfsni-node.nekopass.ru&sid=157d7339554b3988#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40meliproxyy
+
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.62.100:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20TCP-None%20%7C%20%40LonUp_M
+
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.62.100:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20TCP-None%20%7C%20%40LonUp_M
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.100.222:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20TCP-Reality%20%7C%20%40LonUp_M
 
@@ -5561,4 +5551,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22223?encryption=none&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22224?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40VlessConfig
 
 vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@132.243.74.237:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=hyspera.embercascade.org#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40chillguy_vpn
+
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22222?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40PrivateVPNs
 
