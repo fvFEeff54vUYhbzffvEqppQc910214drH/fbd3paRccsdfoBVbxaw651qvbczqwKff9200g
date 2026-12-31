@@ -1,5 +1,19 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+vmess://eyJhaWQiOiIwIiwiaG9zdCI6InhtZmhscHkuY29tIiwibmFtZSI6IlVTIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCB8IEBSYXlkaWthbHggfCAxNDgzNkIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBUQ1AtVExTIHwgQExvblVwX00iLCJhZGQiOiI2Ny4yMjAuOTUuNDkiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
+
+trojan://5abea49277813a05e58f337a5afa1f31@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20TCP-TLS%20%7C%20%40LonUp_M
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.87:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20TCP-Reality%20%7C%20%40LonUp_M
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.8:19999#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40LonUp_M
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjE2LjEwNi4xNzguMjExOjE5OTk5#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40LonUp_M
+
+vless://e733779c-fd49-48ab-8f72-e4ab46c455dd@tv2.samesung.tr:9004?encryption=none&security=reality&type=tcp&headerType=none&sni=cafebazaar.ir&fp=chrome&pbk=BuCrPaIpo_OcMnpGMeuTO2FwrsHYv3Jykfe8X9EVDRA&sid=66b19c2eafbdb05b#%F0%9F%87%AE%F0%9F%87%B7%20TCP-Reality%20%7C%20%40LonUp_M
+
+vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?path=%2Fvless%2F&security=none&encryption=none&type=ws&sni=---%40external_net---%40external_net---%40external_net---%40external_net---%40external_net#%F0%9F%87%AC%F0%9F%87%A7%20WS-None%20%7C%20%40LonUp_M
+
 vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?security=reality&encryption=none&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=buchacloud.msemse.ru&sid=15a718e184b318cd#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
 vless://06285b43-b428-4512-9e49-715154406d4a@45.137.201.93:443?security=reality&encryption=none&pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=bl3-mwscloud.msemse.ru&sid=bf1e9d96359b4450#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
@@ -85,18 +99,4 @@ vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?encryptio
 vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?encryption=none&type=xhttp&security=tls&path=%2FTELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN%3D2048&host=jacqueline.global.ssl.fastly.net&mode=packet-up&sni=grok.com&alpn=h2&fp=chrome&pinSHA256=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E#%F0%9F%8C%90%20XHTTP-TLS%20%7C%20%40filembad
 
 vless://cefdbe02-105f-4b6c-89ec-dffae73de9a6@185.126.66.96:24450?path=%2Fregion-2&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=84-38-184-32.sslip.io&type=ws&allowInsecure=0&sni=84-38-184-32.sslip.io#%F0%9F%8C%90%20WS-TLS%20%7C%20%40vasl_bashim
-
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.26:7252?security=reality&encryption=none&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=odiome.biz&sid=8c01e365#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40vasl_bashim
-
-vless://3a87ed61-c186-4feb-b3fc-d9da4f31842f@connection.qd.je:40443?path=%2Fjoker&security=tls&alpn=http%2F1.1&encryption=none&host=UzKqChVo3.DoGbLuEs.iR&type=ws&sni=UzKqChVo3.DoGbLuEs.iR#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
-
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Lzh1S1gwSWpYd1B4NU8yd1k3bm9UK0pCakxERkl2Tk9TUFFKVmpaSkpHTT0%3D@52.209.66.43:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@18.193.89.93:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@18.159.210.193:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.108:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.182.139:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
