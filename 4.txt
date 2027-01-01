@@ -18,3 +18,13 @@ vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?security=tls&encr
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiWDI5N0FzMzFiUU1Sc0xQ@20.123.9.48:443#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
+vless://90e2a611-00c9-48b5-b101-7e0fc7a77438@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&host=adheres-scruple.quick-cdn.net&path=%2Fws&insecure=0#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://39ec9ef9-04f4-4ff9-a050-eb7a181e2e10@de3.sharecafe.ir:2433?type=xhttp&extra=%7B%22xmux%22%3A%7B%22maxConcurrency%22%3A16%2C%22cMaxReuseTimes%22%3A128%2C%22cMaxLifetimeMs%22%3A1800000%2C%22hMaxRequestTimes%22%3A800%2C%22hMaxReusableSecs%22%3A1800%7D%7D&security=reality&pbk=QZE2pxLFdPCfeowBZXM02Z6A8Rx3b4r9mkmuOMWBFC8&fp=edge&sid=b7e56c01a9d4f230&sni=aparat.com&host=aparat.com&path=%2Fa7k9p2-aparat-xhttp%3Fed%3D2048&mode=auto&encryption=none#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40filembad
+
+vmess://eyJhZGQiOiJ4MTQudG9wc3BlZWRhcmFzaC5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiOWMwN2ZjZjUtMDUxOS00NGVlLWFkNDgtZGFiYmYyNDhiM2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiI0MjE4OCIsInBzIjoiXHVkODNjXHVkZjEwIFRDUC1Ob25lIHwgQGZpbGVtYmFkIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+
+vless://5703f479-729b-4d74-b2de-180d24d5b73c@uk-emergency-service.boryaq.ir:443?path=%2F&security=tls&encryption=none&insecure=0&host=uk-emergency-service.boryaq.ir&fp=firefox&type=ws&allowInsecure=0&sni=uk-emergency-service.boryaq.ir#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://5703f479-729b-4d74-b2de-180d24d5b73c@ukraine.emergency-service.org:443?path=%2F&security=tls&encryption=none&insecure=0&host=ukraine.emergency-service.org&fp=chrome&type=ws&allowInsecure=0&sni=ukraine.emergency-service.org#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
