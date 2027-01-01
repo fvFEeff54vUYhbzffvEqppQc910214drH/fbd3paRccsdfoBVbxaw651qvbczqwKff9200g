@@ -320,6 +320,16 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.158.67:22222?encryption=none
 
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.158.67:22224?encryption=none&security=none&type=tcp#%F0%9F%87%A8%F0%9F%87%B5%20TCP-None%20%7C%20%40VlessConfig
 
+vless://9aac1860-5ac5-425b-8deb-3ac7c5828b44@151.101.193.242:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=piracy-android.video-streams.org&fp=firefox&type=ws&allowInsecure=0&sni=piracy-android.video-streams.org#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
+
+vless://260911e6-cd32-4a0d-a799-98323aaf4cc3@Snapp.ir:8080?path=%2F&security=&encryption=none&host=ga.v-duravex.ir&type=ws#%F0%9F%87%AE%F0%9F%87%B7%20WS-None%20%7C%20%40LonUp_M
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.63:19999#%F0%9F%87%A9%F0%9F%87%AA%20TCP-None%20%7C%20%40LonUp_M
+
+vless://06fa7a86-53cf-4539-a244-69e5584acab3@217.198.190.106:10289?mode=stream-up&path=%2F&security=none&encryption=mlkem768x25519plus.native.0rtt.Tdn75y0B9C-nj-RHHmqIc7LVphD2YyOXMhQ2hDgAkAk&extra=%7B%22mode%22%3A%22stream-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&host=snapp.ir&type=xhttp#%F0%9F%87%AE%F0%9F%87%B7%20XHTTP-None%20%7C%20%40LonUp_M
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.117:19999#%F0%9F%87%A9%F0%9F%87%AA%20TCP-None%20%7C%20%40LonUp_M
+
 vless://e39962ce-1a7e-452b-9f4e-9c808d61bea8@jn.ultimatechat.shop:26505?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=op.morafest.com#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.31:19999#%F0%9F%87%BA%F0%9F%87%B8%20TCP-None%20%7C%20%40LonUp_M
