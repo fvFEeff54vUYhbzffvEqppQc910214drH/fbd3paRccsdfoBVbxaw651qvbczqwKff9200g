@@ -1,5 +1,13 @@
 ss://bm9uZTpmOGY3YUN6Y1BLYnNGOHAz@lil:360?#%F0%9F%91%91
 
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.114.121.145:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@207.210.125.24:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
+
+vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@136.148.172.228:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&security=reality&sid=72970fffa25bc747&sni=ad3b88t.se5.h1clayd.shop&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
+
+vless://cf95ed4c-6469-46ed-b918-32682529e44f@nullnetwork.noxcard.cc:56445?type=tcp&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
+
 vless://3645dd18-933a-4d1d-b34c-49bd581509f4@tun2.seniornetwork.ir:443?security=reality&encryption=none&pbk=1eO-YTuVZbWoC5u4qz88IOr0DVmZ3zcvpT6IPWrbNUc&headerType=&fp=chrome&spx=%2Fea1a5039ac4ea9d&type=tcp&sni=www.aparat.com&sid=00a41f212528c88a#%F0%9F%87%AE%F0%9F%87%B7%20TCP-Reality%20%7C%20%40LonUp_M
 
 vless://235f6567-04d8-4a52-8321-dfaf7ba87be8@iseri.ir:80?path=%2Fhlsd&security=&encryption=mlkem768x25519plus.native.0rtt.uK97MipP2BWhMNL5UWsb3C36vaXzXBZ51-e895rFgQ8&host=iseri.ir&type=ws#%F0%9F%87%AE%F0%9F%87%B7%20WS-None%20%7C%20%40LonUp_M
@@ -74,65 +82,29 @@ vless://935630b3-72fc-4640-9c9e-dccf5e679f50@tsanlyosh.fastshot.net:2087?path=%2
 
 vless://935630b3-72fc-4640-9c9e-dccf5e679f50@217.18.94.69:24431?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=panlyosh.sangjod.com&fp=chrome&type=ws&sni=panlyosh.sangjod.com#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-trojan://invwn4ef-oh1d-7lop-cvq0-ium2ufszadu2@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiN1ZrTXJvSmVLelhwWGxiaXp0MldaOGVrM05uTmRGTw@87.107.127.123:11642#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
-trojan://riwxifz9-cn7w-joa6-0ehl-itlscfiwplft@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiN1ZrTXJvSmVLelhwWGxiaXp0MldaOGVrM05uTmRGTw%3D%3D@87.107.127.123:11642#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
-trojan://0j7teamb-rqo5-f4wa-5o37-cp75ema6iwyw@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+vless://63b197d5-788c-423d-b21e-10507b895d08@ttbdehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ttbdehesh.fastshot.net#%F0%9F%8C%90%20WS-TLS%20%7C%20%40filembad
 
-vless://4c4bf903-6049-4d37-b0e4-1addc0b5e5ff@194.116.236.75:443?type=tcp&security=reality&sni=origin-www.amazon.com&fp=chrome&pbk=lTSYWfP9BqaOWEsH6rXo_eu8JM0ot2CHUOyv67KDshI&sid=12af#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+vless://5a6a6fef-cc99-4f9c-88d5-729e7a4b2517@ttefinhesh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttefinhesh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-vless://9e998501-eaae-4d7e-bbe5-6cecfaef8334@217.69.167.135:15392?type=grpc&security=reality&sni=google.com&fp=chrome&pbk=O8yFUnhj9NOtJ2eUVQTwrGk8HrkHq94QAO090azV428&sid=6a326909#%F0%9F%8C%90%20GRPC-Reality%20%7C%20%40RONINVPN1
+vless://cc63e900-75f4-4b39-84fb-e20c8e0dd780@ttcfinhesh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttcfinhesh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-vless://100cfbe2-afd5-40cf-84df-063b010ee759@194.233.67.103:2053?type=tcp&security=reality&sni=www.apple.com&pbk=un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI&sid=07a66150eac3db28#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+vless://09ae5f10-73fb-4e62-821e-1144226f104a@ttedehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttedehesh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-trojan://pdc7fc55-l5oj-m1it-imaa-70pf5gzlzo3a@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+vless://c3fd89f7-813b-4a6c-ac20-a2da463d9d60@ttddehesh.fastshot.net:2083?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttddehesh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-trojan://wgy3rtvy-wk7l-pym3-cy9v-egnjkk7t5uj2@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+vless://efce74c7-9514-4942-8541-feb2c82ab726@traukyosh.fastshot.net:9443?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=traukyosh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-trojan://onqsqd6o-wtnf-f1wr-14lv-micofuhvmqck@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+vless://27a626c4-06ad-453b-8bdb-fb93ab233976@tqaukyosh.fastshot.net:2096?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tqaukyosh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-vless://9b4792ad-187a-4775-bf4f-9b17b0a774ce@194.41.112.152:8443?type=tcp&security=reality&sni=mozilla.org&fp=firefox&flow=xtls-rprx-vision&pbk=TNsQJHoX2M2u07a6oEPb3tY9U08Aph4Qvdk76dAZdio&sid=82ed5803a8047a3e#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+vless://43a55fd1-aa56-4766-89f7-3d2d54039e1c@ttbfinhesh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttbfinhesh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-vless://455cfdc6-9abf-4e40-863f-5ff6cc63457c@107.181.151.241:443?type=tcp&security=reality&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&pbk=FjcEZNQ8t5E4R04_11T6ghsOutdqwKKrelkuadakoQg&sid=18e4d2d21241#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40RONINVPN1
+vless://e3b9e285-44ca-44b7-9704-7e65a5de74f6@ttafinhesh.fastshot.net:2087?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=ttafinhesh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
-vless://d76542c9-916e-41bb-ad0d-fa37971a8b2e@65.109.211.154:443?type=xhttp&security=reality&path=/@custom_config&sni=yahoo.com&fp=chrome&pbk=CM7AaS7XYEohx4ZNbecHqTqhyX9-Q4MQKlHji1xxI2I&sid=4b272f845593#%F0%9F%8C%90%20XHTTP-Reality%20%7C%20%40RONINVPN1
-
-trojan://m8yoj0ck-448a-no3a-g45k-ysot0bjlc1tu@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://ihauthda-1wyt-vr7y-jzsx-epnpi8wkhwua@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://sx177bgz-f7nc-vpqt-5erv-fu1svu2aiupm@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGU2IFRDUC1UTFMgfCBAUk9OSU5WUE4xIiwiYWRkIjoiMTc4Ljk1LjIyNC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIn0=
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLVRMUyB8IEBST05JTlZQTjEiLCJhZGQiOiJyYXkuc2t5bWlycm9yLmNjIiwicG9ydCI6NDQzLCJpZCI6ImM5OTkyOWUxLTljODItNGEzMy1kMTFlLWYxNzcyNDdiOGY2MyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwiaG9zdCI6InJheS5za3ltaXJyb3IuY2MiLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InJheS5za3ltaXJyb3IuY2MifQ==
-
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIFdTLU5vbmUgfCBAUk9OSU5WUE4xIiwiYWRkIjoiMTA0LjIxLjQuMTQiLCJwb3J0IjoyMDg2LCJpZCI6IjdkOTNlOTkyLTQ4Y2YtNDJkNC04NGY4LTc1NzY4ZTgxNWE0YyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii8ifQ==
-
-trojan://0x1mocej-4jd9-9wca-3ajn-guuxj0vr52qj@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://vjilk380-wylk-urq3-e3b8-44efjmmowee6@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://bbjnd0vw-ujkc-z2wj-u44f-3xf9vgzxz8s8@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://fc5ba91a-acd7-11ef-97e0-f23c9164ca5d@d098f85f-swkhs0-t917sa-12ach.cu.plebai.net:15229?security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://cMCQxnflDO@31.76.10.180:36508?security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40RONINVPN1
-
-trojan://or3qdb7v-gito-qziq-rkcz-t1mw24zpguc2@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://yvlraisv-fige-d5no-e22n-7rdof5d4u7u5@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://rvuwdc18-tesw-nvvp-wem4-5xhhivliedaw@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.197.18:19999#%F0%9F%8C%90%20TCP-None%20%7C%20%40RONINVPN1
-
-trojan://aoqg1vkb-bwqz-xu4j-7ff1-014qf8ehm7gz@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://xvowcd6s-q20m-0a2m-vjep-xwmlwaqkvl55@127.0.0.1:2080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
-
-trojan://ibd9x04i-5h3u-rhbm-5mbo-d2ps3bokkl35@127.0.0.1:4080?security=tls&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40RONINVPN1
+vless://964c170b-7d0e-4aa3-bdee-895ebb1128c0@tsatryosh.fastshot.net:8443?path=%2F&security=tls&alpn=h3%2Ch2&encryption=none&fp=chrome&type=ws&sni=tsatryosh.fastshot.net#%F0%9F%87%AE%F0%9F%87%B7%20WS-TLS%20%7C%20%40LonUp_M
 
 vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de01.dynv6.net:443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
 
@@ -303,12 +275,4 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.178.140:52014?encryption=no
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.64.138.148:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
 
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@176.116.32.17:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
-
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.114.121.145:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
-
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@207.210.125.24:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40filembad
-
-vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@136.148.172.228:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&security=reality&sid=72970fffa25bc747&sni=ad3b88t.se5.h1clayd.shop&type=tcp#%F0%9F%8C%90%20TCP-Reality%20%7C%20%40filembad
-
-vless://cf95ed4c-6469-46ed-b918-32682529e44f@nullnetwork.noxcard.cc:56445?type=tcp&security=none#%F0%9F%8C%90%20TCP-None%20%7C%20%40filembad
 
